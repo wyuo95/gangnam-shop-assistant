@@ -1,0 +1,65 @@
+{
+  "source": "https://data.seoul.go.kr/dataList/OA-12914/F/1/datasetView.do",
+  "checked_at": "2026-12-07T09:09:43.719Z",
+  "files": [
+    {
+      "file": "CARD_SUBWAY_MONTH_202610.csv",
+      "sequence": "159",
+      "status": "already present"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202609.csv",
+      "sequence": "158",
+      "bytes": 1194283,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202608.csv",
+      "sequence": "157",
+      "bytes": 1234024,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202607.csv",
+      "sequence": "156",
+      "bytes": 1234696,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202606.csv",
+      "sequence": "155",
+      "bytes": 1195436,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202605.csv",
+      "sequence": "154",
+      "bytes": 1235036,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202604.csv",
+      "sequence": "153",
+      "bytes": 1197090,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202603.csv",
+      "sequence": "152",
+      "bytes": 1235450,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202602.csv",
+      "sequence": "151",
+      "bytes": 1113161,
+      "status": "downloaded"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202601.csv",
+      "sequence": "150",
+      "bytes": 1233660,
+      "status": "downloaded"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "provider": "서울특별시",
+  "name": "서울시 지하철호선별 역별 승하차 인원 정보",
+  "url": "https://data.seoul.go.kr/dataList/OA-12914/F/1/datasetView.do",
+  "license": "이용허락범위 제한 없음",
+  "source_files": [
+    {
+      "file": "CARD_SUBWAY_MONTH_202601.csv",
+      "sha256": "3b8daafa5d40947094d823adc493ab8d3cf6fba5671acf7d90d3f8fbb87597c0"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202602.csv",
+      "sha256": "60ab401342be1038e01f0a684fc2cc08fe9302a2df81a38812c3890aae11fb81"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202603.csv",
+      "sha256": "312f42caf767d68ce64d60a125dbfd0c69b8d42c83e58ad29d42b4306b528003"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202604.csv",
+      "sha256": "4c9a8c0f6b8d500ad69c22f2d86f1544e229f59c020239f60c2ddf721594f04f"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202605.csv",
+      "sha256": "edcc0c504d0ec9a91e24865cd640f901629043670425ce15bce8ee1487330315"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202606.csv",
+      "sha256": "26fc2c8905d5f7c81fa1f14a966dca57471e8a6d464b82c416f1810786ec5598"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202607.csv",
+      "sha256": "021476345c07ed45510ca2540cddcfbd32177147bf06a87f281acac942077350"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202608.csv",
+      "sha256": "1db9c1b857136042125a7c2cf82b9525f96163344543d1f90f78d1a507f0ade4"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202609.csv",
+      "sha256": "cd2409a08edb68055343b598fee7cf14745522d090ddc40179b267feb34c192f"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202610.csv",
+      "sha256": "dca434c3b966c171697f35999ac9fbb54a258225ccb829f3c5082663fe89eb02"
+    }
+  ],
+  "encoding": "UTF-8 BOM",
+  "raw_selected_rows": 304,
+  "checked_date": "2026-12-07",
+  "availability": "공식 월별 원본 파일 기준 2026년 1~10월. 실시간 또는 2026년 전체 자료가 아님. 11~12월은 미포함.",
+  "missing_days": 0,
+  "duplicate_rows": 0,
+  "invalid_values": 0,
+  "processing": "단일 데이터셋 OA-12914의 월별 원본 10개에서 2호선·강남 정확히 일치하는 행만 선택. 일별 승차총승객수+하차총승객수. 이상치 임의 삭제·결측값 보간 없음.",
+  "weekday_definition": "월~금 / 토~일. 공휴일을 별도 분류하지 않음."
+}

@@ -1,0 +1,2680 @@
+{
+  "summary": {
+    "period": {
+      "start": "2026-01-01",
+      "end": "2026-10-31"
+    },
+    "count": 304,
+    "metrics": {
+      "count": 304,
+      "total": 46429896,
+      "mean": 152729.92,
+      "weekday": {
+        "count": 217,
+        "total": 37706875,
+        "mean": 173764.4
+      },
+      "weekend": {
+        "count": 87,
+        "total": 8723021,
+        "mean": 100264.61
+      },
+      "weekday_vs_weekend_pct": 73.31,
+      "highest_month": {
+        "month": 4,
+        "count": 30,
+        "total": 4841161,
+        "mean": 161372.03,
+        "change_pct": 2.71
+      },
+      "lowest_month": {
+        "month": 2,
+        "count": 28,
+        "total": 4078932,
+        "mean": 145676.14,
+        "change_pct": -6.94
+      },
+      "min_day": {
+        "date": "2026-02-17",
+        "weekday": 1,
+        "boarding": 14973,
+        "alighting": 14948,
+        "total": 29921,
+        "moving_average_7": 115564.29
+      },
+      "max_day": {
+        "date": "2026-01-13",
+        "weekday": 1,
+        "boarding": 106680,
+        "alighting": 97025,
+        "total": 203705,
+        "moving_average_7": 163463.43
+      }
+    },
+    "trend": "10월 하루 평균은 직전 달 대비 +0.59% 변화했습니다. 미래의 추세를 보장하지 않습니다.",
+    "observations": [
+      "평일 하루 평균 173,764.40건, 주말 100,264.61건으로 평일이 73.31% 많았습니다. 평일 대상 행사 계획의 참고 자료가 됩니다.",
+      "하루 평균이 가장 높은 달은 4월(161,372.03건), 가장 낮은 달은 2월(145,676.14건)이었습니다. 해당 연도의 월별 차이이며 매년 반복된다고 단정할 수 없습니다.",
+      "10월 하루 평균은 148,966.39건으로 직전 달 대비 +0.59% 변화했습니다. 행사를 계획할 때 가게 자체 방문·매출 추이도 별도로 확인해야 합니다."
+    ]
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "count": 31,
+      "total": 4852894,
+      "mean": 156544.97,
+      "change_pct": null
+    },
+    {
+      "month": 2,
+      "count": 28,
+      "total": 4078932,
+      "mean": 145676.14,
+      "change_pct": -6.94
+    },
+    {
+      "month": 3,
+      "count": 31,
+      "total": 4870409,
+      "mean": 157109.97,
+      "change_pct": 7.85
+    },
+    {
+      "month": 4,
+      "count": 30,
+      "total": 4841161,
+      "mean": 161372.03,
+      "change_pct": 2.71
+    },
+    {
+      "month": 5,
+      "count": 31,
+      "total": 4577941,
+      "mean": 147675.52,
+      "change_pct": -8.49
+    },
+    {
+      "month": 6,
+      "count": 30,
+      "total": 4687684,
+      "mean": 156256.13,
+      "change_pct": 5.81
+    },
+    {
+      "month": 7,
+      "count": 31,
+      "total": 4861077,
+      "mean": 156808.94,
+      "change_pct": 0.35
+    },
+    {
+      "month": 8,
+      "count": 31,
+      "total": 4599121,
+      "mean": 148358.74,
+      "change_pct": -5.39
+    },
+    {
+      "month": 9,
+      "count": 30,
+      "total": 4442719,
+      "mean": 148090.63,
+      "change_pct": -0.18
+    },
+    {
+      "month": 10,
+      "count": 31,
+      "total": 4617958,
+      "mean": 148966.39,
+      "change_pct": 0.59
+    }
+  ],
+  "weekdays": [
+    {
+      "weekday": 0,
+      "count": 43,
+      "total": 7019660,
+      "mean": 163247.91
+    },
+    {
+      "weekday": 1,
+      "count": 43,
+      "total": 7473259,
+      "mean": 173796.72
+    },
+    {
+      "weekday": 2,
+      "count": 43,
+      "total": 7507996,
+      "mean": 174604.56
+    },
+    {
+      "weekday": 3,
+      "count": 44,
+      "total": 7744788,
+      "mean": 176017.91
+    },
+    {
+      "weekday": 4,
+      "count": 44,
+      "total": 7961172,
+      "mean": 180935.73
+    },
+    {
+      "weekday": 5,
+      "count": 44,
+      "total": 5499421,
+      "mean": 124986.84
+    },
+    {
+      "weekday": 6,
+      "count": 43,
+      "total": 3223600,
+      "mean": 74967.44
+    }
+  ],
+  "groups": {
+    "weekday": {
+      "count": 217,
+      "total": 37706875,
+      "mean": 173764.4
+    },
+    "weekend": {
+      "count": 87,
+      "total": 8723021,
+      "mean": 100264.61
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-01-01",
+      "weekday": 3,
+      "boarding": 25884,
+      "alighting": 24776,
+      "total": 50660,
+      "moving_average_7": null
+    },
+    {
+      "date": "2026-01-02",
+      "weekday": 4,
+      "boarding": 80684,
+      "alighting": 79612,
+      "total": 160296,
+      "moving_average_7": null
+    },
+    {
+      "date": "2026-01-03",
+      "weekday": 5,
+      "boarding": 55480,
+      "alighting": 55055,
+      "total": 110535,
+      "moving_average_7": null
+    },
+    {
+      "date": "2026-01-04",
+      "weekday": 6,
+      "boarding": 33023,
+      "alighting": 32009,
+      "total": 65032,
+      "moving_average_7": null
+    },
+    {
+      "date": "2026-01-05",
+      "weekday": 0,
+      "boarding": 91985,
+      "alighting": 89933,
+      "total": 181918,
+      "moving_average_7": null
+    },
+    {
+      "date": "2026-01-06",
+      "weekday": 1,
+      "boarding": 92873,
+      "alighting": 90982,
+      "total": 183855,
+      "moving_average_7": null
+    },
+    {
+      "date": "2026-01-07",
+      "weekday": 2,
+      "boarding": 92502,
+      "alighting": 90069,
+      "total": 182571,
+      "moving_average_7": 133552.43
+    },
+    {
+      "date": "2026-01-08",
+      "weekday": 3,
+      "boarding": 92066,
+      "alighting": 89790,
+      "total": 181856,
+      "moving_average_7": 152294.71
+    },
+    {
+      "date": "2026-01-09",
+      "weekday": 4,
+      "boarding": 98554,
+      "alighting": 97483,
+      "total": 196037,
+      "moving_average_7": 157400.57
+    },
+    {
+      "date": "2026-01-10",
+      "weekday": 5,
+      "boarding": 67573,
+      "alighting": 64587,
+      "total": 132160,
+      "moving_average_7": 160489.86
+    },
+    {
+      "date": "2026-01-11",
+      "weekday": 6,
+      "boarding": 35756,
+      "alighting": 33247,
+      "total": 69003,
+      "moving_average_7": 161057.14
+    },
+    {
+      "date": "2026-01-12",
+      "weekday": 0,
+      "boarding": 93357,
+      "alighting": 85555,
+      "total": 178912,
+      "moving_average_7": 160627.71
+    },
+    {
+      "date": "2026-01-13",
+      "weekday": 1,
+      "boarding": 106680,
+      "alighting": 97025,
+      "total": 203705,
+      "moving_average_7": 163463.43
+    },
+    {
+      "date": "2026-01-14",
+      "weekday": 2,
+      "boarding": 104057,
+      "alighting": 99142,
+      "total": 203199,
+      "moving_average_7": 166410.29
+    },
+    {
+      "date": "2026-01-15",
+      "weekday": 3,
+      "boarding": 94158,
+      "alighting": 91977,
+      "total": 186135,
+      "moving_average_7": 167021.57
+    },
+    {
+      "date": "2026-01-16",
+      "weekday": 4,
+      "boarding": 98940,
+      "alighting": 98099,
+      "total": 197039,
+      "moving_average_7": 167164.71
+    },
+    {
+      "date": "2026-01-17",
+      "weekday": 5,
+      "boarding": 68200,
+      "alighting": 67022,
+      "total": 135222,
+      "moving_average_7": 167602.14
+    },
+    {
+      "date": "2026-01-18",
+      "weekday": 6,
+      "boarding": 37919,
+      "alighting": 36062,
+      "total": 73981,
+      "moving_average_7": 168313.29
+    },
+    {
+      "date": "2026-01-19",
+      "weekday": 0,
+      "boarding": 92205,
+      "alighting": 90131,
+      "total": 182336,
+      "moving_average_7": 168802.43
+    },
+    {
+      "date": "2026-01-20",
+      "weekday": 1,
+      "boarding": 91358,
+      "alighting": 89033,
+      "total": 180391,
+      "moving_average_7": 165471.86
+    },
+    {
+      "date": "2026-01-21",
+      "weekday": 2,
+      "boarding": 91214,
+      "alighting": 88773,
+      "total": 179987,
+      "moving_average_7": 162155.86
+    },
+    {
+      "date": "2026-01-22",
+      "weekday": 3,
+      "boarding": 91530,
+      "alighting": 89589,
+      "total": 181119,
+      "moving_average_7": 161439.29
+    },
+    {
+      "date": "2026-01-23",
+      "weekday": 4,
+      "boarding": 97500,
+      "alighting": 95240,
+      "total": 192740,
+      "moving_average_7": 160825.14
+    },
+    {
+      "date": "2026-01-24",
+      "weekday": 5,
+      "boarding": 64609,
+      "alighting": 63951,
+      "total": 128560,
+      "moving_average_7": 159873.43
+    },
+    {
+      "date": "2026-01-25",
+      "weekday": 6,
+      "boarding": 35825,
+      "alighting": 34120,
+      "total": 69945,
+      "moving_average_7": 159296.86
+    },
+    {
+      "date": "2026-01-26",
+      "weekday": 0,
+      "boarding": 89650,
+      "alighting": 87849,
+      "total": 177499,
+      "moving_average_7": 158605.86
+    },
+    {
+      "date": "2026-01-27",
+      "weekday": 1,
+      "boarding": 92910,
+      "alighting": 90579,
+      "total": 183489,
+      "moving_average_7": 159048.43
+    },
+    {
+      "date": "2026-01-28",
+      "weekday": 2,
+      "boarding": 91846,
+      "alighting": 89541,
+      "total": 181387,
+      "moving_average_7": 159248.43
+    },
+    {
+      "date": "2026-01-29",
+      "weekday": 3,
+      "boarding": 92717,
+      "alighting": 90616,
+      "total": 183333,
+      "moving_average_7": 159564.71
+    },
+    {
+      "date": "2026-01-30",
+      "weekday": 4,
+      "boarding": 96223,
+      "alighting": 95061,
+      "total": 191284,
+      "moving_average_7": 159356.71
+    },
+    {
+      "date": "2026-01-31",
+      "weekday": 5,
+      "boarding": 64882,
+      "alighting": 63826,
+      "total": 128708,
+      "moving_average_7": 159377.86
+    },
+    {
+      "date": "2026-02-01",
+      "weekday": 6,
+      "boarding": 35962,
+      "alighting": 34563,
+      "total": 70525,
+      "moving_average_7": 159460.71
+    },
+    {
+      "date": "2026-02-02",
+      "weekday": 0,
+      "boarding": 90129,
+      "alighting": 88512,
+      "total": 178641,
+      "moving_average_7": 159623.86
+    },
+    {
+      "date": "2026-02-03",
+      "weekday": 1,
+      "boarding": 92286,
+      "alighting": 90248,
+      "total": 182534,
+      "moving_average_7": 159487.43
+    },
+    {
+      "date": "2026-02-04",
+      "weekday": 2,
+      "boarding": 91108,
+      "alighting": 89741,
+      "total": 180849,
+      "moving_average_7": 159410.57
+    },
+    {
+      "date": "2026-02-05",
+      "weekday": 3,
+      "boarding": 93257,
+      "alighting": 91078,
+      "total": 184335,
+      "moving_average_7": 159553.71
+    },
+    {
+      "date": "2026-02-06",
+      "weekday": 4,
+      "boarding": 96131,
+      "alighting": 94944,
+      "total": 191075,
+      "moving_average_7": 159523.86
+    },
+    {
+      "date": "2026-02-07",
+      "weekday": 5,
+      "boarding": 65956,
+      "alighting": 64027,
+      "total": 129983,
+      "moving_average_7": 159706.0
+    },
+    {
+      "date": "2026-02-08",
+      "weekday": 6,
+      "boarding": 36589,
+      "alighting": 34549,
+      "total": 71138,
+      "moving_average_7": 159793.57
+    },
+    {
+      "date": "2026-02-09",
+      "weekday": 0,
+      "boarding": 91553,
+      "alighting": 89714,
+      "total": 181267,
+      "moving_average_7": 160168.71
+    },
+    {
+      "date": "2026-02-10",
+      "weekday": 1,
+      "boarding": 95750,
+      "alighting": 92132,
+      "total": 187882,
+      "moving_average_7": 160932.71
+    },
+    {
+      "date": "2026-02-11",
+      "weekday": 2,
+      "boarding": 95623,
+      "alighting": 93924,
+      "total": 189547,
+      "moving_average_7": 162175.29
+    },
+    {
+      "date": "2026-02-12",
+      "weekday": 3,
+      "boarding": 96519,
+      "alighting": 95130,
+      "total": 191649,
+      "moving_average_7": 163220.14
+    },
+    {
+      "date": "2026-02-13",
+      "weekday": 4,
+      "boarding": 95092,
+      "alighting": 94115,
+      "total": 189207,
+      "moving_average_7": 162953.29
+    },
+    {
+      "date": "2026-02-14",
+      "weekday": 5,
+      "boarding": 53284,
+      "alighting": 52664,
+      "total": 105948,
+      "moving_average_7": 159519.71
+    },
+    {
+      "date": "2026-02-15",
+      "weekday": 6,
+      "boarding": 30140,
+      "alighting": 30141,
+      "total": 60281,
+      "moving_average_7": 157968.71
+    },
+    {
+      "date": "2026-02-16",
+      "weekday": 0,
+      "boarding": 21453,
+      "alighting": 20944,
+      "total": 42397,
+      "moving_average_7": 138130.14
+    },
+    {
+      "date": "2026-02-17",
+      "weekday": 1,
+      "boarding": 14973,
+      "alighting": 14948,
+      "total": 29921,
+      "moving_average_7": 115564.29
+    },
+    {
+      "date": "2026-02-18",
+      "weekday": 2,
+      "boarding": 28507,
+      "alighting": 28111,
+      "total": 56618,
+      "moving_average_7": 96574.43
+    },
+    {
+      "date": "2026-02-19",
+      "weekday": 3,
+      "boarding": 84982,
+      "alighting": 82677,
+      "total": 167659,
+      "moving_average_7": 93147.29
+    },
+    {
+      "date": "2026-02-20",
+      "weekday": 4,
+      "boarding": 93421,
+      "alighting": 92405,
+      "total": 185826,
+      "moving_average_7": 92664.29
+    },
+    {
+      "date": "2026-02-21",
+      "weekday": 5,
+      "boarding": 66640,
+      "alighting": 65968,
+      "total": 132608,
+      "moving_average_7": 96472.86
+    },
+    {
+      "date": "2026-02-22",
+      "weekday": 6,
+      "boarding": 39556,
+      "alighting": 37586,
+      "total": 77142,
+      "moving_average_7": 98881.57
+    },
+    {
+      "date": "2026-02-23",
+      "weekday": 0,
+      "boarding": 94133,
+      "alighting": 92167,
+      "total": 186300,
+      "moving_average_7": 119439.14
+    },
+    {
+      "date": "2026-02-24",
+      "weekday": 1,
+      "boarding": 94265,
+      "alighting": 91946,
+      "total": 186211,
+      "moving_average_7": 141766.29
+    },
+    {
+      "date": "2026-02-25",
+      "weekday": 2,
+      "boarding": 96716,
+      "alighting": 94205,
+      "total": 190921,
+      "moving_average_7": 160952.43
+    },
+    {
+      "date": "2026-02-26",
+      "weekday": 3,
+      "boarding": 96471,
+      "alighting": 94071,
+      "total": 190542,
+      "moving_average_7": 164221.43
+    },
+    {
+      "date": "2026-02-27",
+      "weekday": 4,
+      "boarding": 100865,
+      "alighting": 100189,
+      "total": 201054,
+      "moving_average_7": 166396.86
+    },
+    {
+      "date": "2026-02-28",
+      "weekday": 5,
+      "boarding": 68740,
+      "alighting": 68132,
+      "total": 136872,
+      "moving_average_7": 167006.0
+    },
+    {
+      "date": "2026-03-01",
+      "weekday": 6,
+      "boarding": 39826,
+      "alighting": 39782,
+      "total": 79608,
+      "moving_average_7": 167358.29
+    },
+    {
+      "date": "2026-03-02",
+      "weekday": 0,
+      "boarding": 37375,
+      "alighting": 35939,
+      "total": 73314,
+      "moving_average_7": 151217.43
+    },
+    {
+      "date": "2026-03-03",
+      "weekday": 1,
+      "boarding": 86553,
+      "alighting": 84837,
+      "total": 171390,
+      "moving_average_7": 149100.14
+    },
+    {
+      "date": "2026-03-04",
+      "weekday": 2,
+      "boarding": 89530,
+      "alighting": 87821,
+      "total": 177351,
+      "moving_average_7": 147161.57
+    },
+    {
+      "date": "2026-03-05",
+      "weekday": 3,
+      "boarding": 92266,
+      "alighting": 89748,
+      "total": 182014,
+      "moving_average_7": 145943.29
+    },
+    {
+      "date": "2026-03-06",
+      "weekday": 4,
+      "boarding": 99166,
+      "alighting": 97819,
+      "total": 196985,
+      "moving_average_7": 145362.0
+    },
+    {
+      "date": "2026-03-07",
+      "weekday": 5,
+      "boarding": 69084,
+      "alighting": 67672,
+      "total": 136756,
+      "moving_average_7": 145345.43
+    },
+    {
+      "date": "2026-03-08",
+      "weekday": 6,
+      "boarding": 39855,
+      "alighting": 38565,
+      "total": 78420,
+      "moving_average_7": 145175.71
+    },
+    {
+      "date": "2026-03-09",
+      "weekday": 0,
+      "boarding": 90075,
+      "alighting": 88510,
+      "total": 178585,
+      "moving_average_7": 160214.43
+    },
+    {
+      "date": "2026-03-10",
+      "weekday": 1,
+      "boarding": 92649,
+      "alighting": 90122,
+      "total": 182771,
+      "moving_average_7": 161840.29
+    },
+    {
+      "date": "2026-03-11",
+      "weekday": 2,
+      "boarding": 92056,
+      "alighting": 90169,
+      "total": 182225,
+      "moving_average_7": 162536.57
+    },
+    {
+      "date": "2026-03-12",
+      "weekday": 3,
+      "boarding": 93387,
+      "alighting": 91308,
+      "total": 184695,
+      "moving_average_7": 162919.57
+    },
+    {
+      "date": "2026-03-13",
+      "weekday": 4,
+      "boarding": 100706,
+      "alighting": 99156,
+      "total": 199862,
+      "moving_average_7": 163330.57
+    },
+    {
+      "date": "2026-03-14",
+      "weekday": 5,
+      "boarding": 69854,
+      "alighting": 68945,
+      "total": 138799,
+      "moving_average_7": 163622.43
+    },
+    {
+      "date": "2026-03-15",
+      "weekday": 6,
+      "boarding": 40862,
+      "alighting": 40392,
+      "total": 81254,
+      "moving_average_7": 164027.29
+    },
+    {
+      "date": "2026-03-16",
+      "weekday": 0,
+      "boarding": 89655,
+      "alighting": 87832,
+      "total": 177487,
+      "moving_average_7": 163870.43
+    },
+    {
+      "date": "2026-03-17",
+      "weekday": 1,
+      "boarding": 91126,
+      "alighting": 89443,
+      "total": 180569,
+      "moving_average_7": 163555.86
+    },
+    {
+      "date": "2026-03-18",
+      "weekday": 2,
+      "boarding": 88757,
+      "alighting": 87398,
+      "total": 176155,
+      "moving_average_7": 162688.71
+    },
+    {
+      "date": "2026-03-19",
+      "weekday": 3,
+      "boarding": 93121,
+      "alighting": 91024,
+      "total": 184145,
+      "moving_average_7": 162610.14
+    },
+    {
+      "date": "2026-03-20",
+      "weekday": 4,
+      "boarding": 99540,
+      "alighting": 98097,
+      "total": 197637,
+      "moving_average_7": 162292.29
+    },
+    {
+      "date": "2026-03-21",
+      "weekday": 5,
+      "boarding": 71400,
+      "alighting": 70827,
+      "total": 142227,
+      "moving_average_7": 162782.0
+    },
+    {
+      "date": "2026-03-22",
+      "weekday": 6,
+      "boarding": 40612,
+      "alighting": 39288,
+      "total": 79900,
+      "moving_average_7": 162588.57
+    },
+    {
+      "date": "2026-03-23",
+      "weekday": 0,
+      "boarding": 89012,
+      "alighting": 87807,
+      "total": 176819,
+      "moving_average_7": 162493.14
+    },
+    {
+      "date": "2026-03-24",
+      "weekday": 1,
+      "boarding": 91069,
+      "alighting": 89222,
+      "total": 180291,
+      "moving_average_7": 162453.43
+    },
+    {
+      "date": "2026-03-25",
+      "weekday": 2,
+      "boarding": 91470,
+      "alighting": 89683,
+      "total": 181153,
+      "moving_average_7": 163167.43
+    },
+    {
+      "date": "2026-03-26",
+      "weekday": 3,
+      "boarding": 92224,
+      "alighting": 90836,
+      "total": 183060,
+      "moving_average_7": 163012.43
+    },
+    {
+      "date": "2026-03-27",
+      "weekday": 4,
+      "boarding": 98386,
+      "alighting": 97185,
+      "total": 195571,
+      "moving_average_7": 162717.29
+    },
+    {
+      "date": "2026-03-28",
+      "weekday": 5,
+      "boarding": 70418,
+      "alighting": 69360,
+      "total": 139778,
+      "moving_average_7": 162367.43
+    },
+    {
+      "date": "2026-03-29",
+      "weekday": 6,
+      "boarding": 40303,
+      "alighting": 39295,
+      "total": 79598,
+      "moving_average_7": 162324.29
+    },
+    {
+      "date": "2026-03-30",
+      "weekday": 0,
+      "boarding": 88154,
+      "alighting": 86009,
+      "total": 174163,
+      "moving_average_7": 161944.86
+    },
+    {
+      "date": "2026-03-31",
+      "weekday": 1,
+      "boarding": 89585,
+      "alighting": 88242,
+      "total": 177827,
+      "moving_average_7": 161592.86
+    },
+    {
+      "date": "2026-04-01",
+      "weekday": 2,
+      "boarding": 89533,
+      "alighting": 87586,
+      "total": 177119,
+      "moving_average_7": 161016.57
+    },
+    {
+      "date": "2026-04-02",
+      "weekday": 3,
+      "boarding": 92400,
+      "alighting": 90708,
+      "total": 183108,
+      "moving_average_7": 161023.43
+    },
+    {
+      "date": "2026-04-03",
+      "weekday": 4,
+      "boarding": 98507,
+      "alighting": 97435,
+      "total": 195942,
+      "moving_average_7": 161076.43
+    },
+    {
+      "date": "2026-04-04",
+      "weekday": 5,
+      "boarding": 67274,
+      "alighting": 66872,
+      "total": 134146,
+      "moving_average_7": 160271.86
+    },
+    {
+      "date": "2026-04-05",
+      "weekday": 6,
+      "boarding": 39669,
+      "alighting": 38789,
+      "total": 78458,
+      "moving_average_7": 160109.0
+    },
+    {
+      "date": "2026-04-06",
+      "weekday": 0,
+      "boarding": 88322,
+      "alighting": 86912,
+      "total": 175234,
+      "moving_average_7": 160262.0
+    },
+    {
+      "date": "2026-04-07",
+      "weekday": 1,
+      "boarding": 91884,
+      "alighting": 90277,
+      "total": 182161,
+      "moving_average_7": 160881.14
+    },
+    {
+      "date": "2026-04-08",
+      "weekday": 2,
+      "boarding": 90719,
+      "alighting": 88855,
+      "total": 179574,
+      "moving_average_7": 161231.86
+    },
+    {
+      "date": "2026-04-09",
+      "weekday": 3,
+      "boarding": 90583,
+      "alighting": 87814,
+      "total": 178397,
+      "moving_average_7": 160558.86
+    },
+    {
+      "date": "2026-04-10",
+      "weekday": 4,
+      "boarding": 96637,
+      "alighting": 95936,
+      "total": 192573,
+      "moving_average_7": 160077.57
+    },
+    {
+      "date": "2026-04-11",
+      "weekday": 5,
+      "boarding": 66906,
+      "alighting": 65597,
+      "total": 132503,
+      "moving_average_7": 159842.86
+    },
+    {
+      "date": "2026-04-12",
+      "weekday": 6,
+      "boarding": 38671,
+      "alighting": 36818,
+      "total": 75489,
+      "moving_average_7": 159418.71
+    },
+    {
+      "date": "2026-04-13",
+      "weekday": 0,
+      "boarding": 89070,
+      "alighting": 87073,
+      "total": 176143,
+      "moving_average_7": 159548.57
+    },
+    {
+      "date": "2026-04-14",
+      "weekday": 1,
+      "boarding": 90577,
+      "alighting": 88906,
+      "total": 179483,
+      "moving_average_7": 159166.0
+    },
+    {
+      "date": "2026-04-15",
+      "weekday": 2,
+      "boarding": 90337,
+      "alighting": 88019,
+      "total": 178356,
+      "moving_average_7": 158992.0
+    },
+    {
+      "date": "2026-04-16",
+      "weekday": 3,
+      "boarding": 91228,
+      "alighting": 89371,
+      "total": 180599,
+      "moving_average_7": 159306.57
+    },
+    {
+      "date": "2026-04-17",
+      "weekday": 4,
+      "boarding": 94680,
+      "alighting": 93405,
+      "total": 188085,
+      "moving_average_7": 158665.43
+    },
+    {
+      "date": "2026-04-18",
+      "weekday": 5,
+      "boarding": 63878,
+      "alighting": 63202,
+      "total": 127080,
+      "moving_average_7": 157890.71
+    },
+    {
+      "date": "2026-04-19",
+      "weekday": 6,
+      "boarding": 36939,
+      "alighting": 35885,
+      "total": 72824,
+      "moving_average_7": 157510.0
+    },
+    {
+      "date": "2026-04-20",
+      "weekday": 0,
+      "boarding": 86720,
+      "alighting": 84843,
+      "total": 171563,
+      "moving_average_7": 156855.71
+    },
+    {
+      "date": "2026-04-21",
+      "weekday": 1,
+      "boarding": 89252,
+      "alighting": 87090,
+      "total": 176342,
+      "moving_average_7": 156407.0
+    },
+    {
+      "date": "2026-04-22",
+      "weekday": 2,
+      "boarding": 89199,
+      "alighting": 87351,
+      "total": 176550,
+      "moving_average_7": 156149.0
+    },
+    {
+      "date": "2026-04-23",
+      "weekday": 3,
+      "boarding": 91930,
+      "alighting": 90034,
+      "total": 181964,
+      "moving_average_7": 156344.0
+    },
+    {
+      "date": "2026-04-24",
+      "weekday": 4,
+      "boarding": 97671,
+      "alighting": 96373,
+      "total": 194044,
+      "moving_average_7": 157195.29
+    },
+    {
+      "date": "2026-04-25",
+      "weekday": 5,
+      "boarding": 67825,
+      "alighting": 66264,
+      "total": 134089,
+      "moving_average_7": 158196.57
+    },
+    {
+      "date": "2026-04-26",
+      "weekday": 6,
+      "boarding": 39887,
+      "alighting": 38006,
+      "total": 77893,
+      "moving_average_7": 158920.71
+    },
+    {
+      "date": "2026-04-27",
+      "weekday": 0,
+      "boarding": 89993,
+      "alighting": 87960,
+      "total": 177953,
+      "moving_average_7": 159833.57
+    },
+    {
+      "date": "2026-04-28",
+      "weekday": 1,
+      "boarding": 92542,
+      "alighting": 90937,
+      "total": 183479,
+      "moving_average_7": 160853.14
+    },
+    {
+      "date": "2026-04-29",
+      "weekday": 2,
+      "boarding": 92484,
+      "alighting": 90757,
+      "total": 183241,
+      "moving_average_7": 161809.0
+    },
+    {
+      "date": "2026-04-30",
+      "weekday": 3,
+      "boarding": 98822,
+      "alighting": 97947,
+      "total": 196769,
+      "moving_average_7": 163924.0
+    },
+    {
+      "date": "2026-05-01",
+      "weekday": 4,
+      "boarding": 56904,
+      "alighting": 56781,
+      "total": 113685,
+      "moving_average_7": 152444.14
+    },
+    {
+      "date": "2026-05-02",
+      "weekday": 5,
+      "boarding": 59964,
+      "alighting": 58975,
+      "total": 118939,
+      "moving_average_7": 150279.86
+    },
+    {
+      "date": "2026-05-03",
+      "weekday": 6,
+      "boarding": 38314,
+      "alighting": 36857,
+      "total": 75171,
+      "moving_average_7": 149891.0
+    },
+    {
+      "date": "2026-05-04",
+      "weekday": 0,
+      "boarding": 84694,
+      "alighting": 83040,
+      "total": 167734,
+      "moving_average_7": 148431.14
+    },
+    {
+      "date": "2026-05-05",
+      "weekday": 1,
+      "boarding": 40017,
+      "alighting": 39003,
+      "total": 79020,
+      "moving_average_7": 133508.43
+    },
+    {
+      "date": "2026-05-06",
+      "weekday": 2,
+      "boarding": 91795,
+      "alighting": 89595,
+      "total": 181390,
+      "moving_average_7": 133244.0
+    },
+    {
+      "date": "2026-05-07",
+      "weekday": 3,
+      "boarding": 92886,
+      "alighting": 90734,
+      "total": 183620,
+      "moving_average_7": 131365.57
+    },
+    {
+      "date": "2026-05-08",
+      "weekday": 4,
+      "boarding": 96539,
+      "alighting": 95218,
+      "total": 191757,
+      "moving_average_7": 142518.71
+    },
+    {
+      "date": "2026-05-09",
+      "weekday": 5,
+      "boarding": 65373,
+      "alighting": 64121,
+      "total": 129494,
+      "moving_average_7": 144026.57
+    },
+    {
+      "date": "2026-05-10",
+      "weekday": 6,
+      "boarding": 39906,
+      "alighting": 38418,
+      "total": 78324,
+      "moving_average_7": 144477.0
+    },
+    {
+      "date": "2026-05-11",
+      "weekday": 0,
+      "boarding": 89081,
+      "alighting": 87284,
+      "total": 176365,
+      "moving_average_7": 145710.0
+    },
+    {
+      "date": "2026-05-12",
+      "weekday": 1,
+      "boarding": 92102,
+      "alighting": 89858,
+      "total": 181960,
+      "moving_average_7": 160415.71
+    },
+    {
+      "date": "2026-05-13",
+      "weekday": 2,
+      "boarding": 92470,
+      "alighting": 90101,
+      "total": 182571,
+      "moving_average_7": 160584.43
+    },
+    {
+      "date": "2026-05-14",
+      "weekday": 3,
+      "boarding": 93239,
+      "alighting": 90964,
+      "total": 184203,
+      "moving_average_7": 160667.71
+    },
+    {
+      "date": "2026-05-15",
+      "weekday": 4,
+      "boarding": 98157,
+      "alighting": 96835,
+      "total": 194992,
+      "moving_average_7": 161129.86
+    },
+    {
+      "date": "2026-05-16",
+      "weekday": 5,
+      "boarding": 67653,
+      "alighting": 66937,
+      "total": 134590,
+      "moving_average_7": 161857.86
+    },
+    {
+      "date": "2026-05-17",
+      "weekday": 6,
+      "boarding": 41011,
+      "alighting": 39346,
+      "total": 80357,
+      "moving_average_7": 162148.29
+    },
+    {
+      "date": "2026-05-18",
+      "weekday": 0,
+      "boarding": 89110,
+      "alighting": 87180,
+      "total": 176290,
+      "moving_average_7": 162137.57
+    },
+    {
+      "date": "2026-05-19",
+      "weekday": 1,
+      "boarding": 90261,
+      "alighting": 88745,
+      "total": 179006,
+      "moving_average_7": 161715.57
+    },
+    {
+      "date": "2026-05-20",
+      "weekday": 2,
+      "boarding": 88401,
+      "alighting": 85990,
+      "total": 174391,
+      "moving_average_7": 160547.0
+    },
+    {
+      "date": "2026-05-21",
+      "weekday": 3,
+      "boarding": 90794,
+      "alighting": 88661,
+      "total": 179455,
+      "moving_average_7": 159868.71
+    },
+    {
+      "date": "2026-05-22",
+      "weekday": 4,
+      "boarding": 96755,
+      "alighting": 95209,
+      "total": 191964,
+      "moving_average_7": 159436.14
+    },
+    {
+      "date": "2026-05-23",
+      "weekday": 5,
+      "boarding": 62833,
+      "alighting": 62048,
+      "total": 124881,
+      "moving_average_7": 158049.14
+    },
+    {
+      "date": "2026-05-24",
+      "weekday": 6,
+      "boarding": 39458,
+      "alighting": 39245,
+      "total": 78703,
+      "moving_average_7": 157812.86
+    },
+    {
+      "date": "2026-05-25",
+      "weekday": 0,
+      "boarding": 41425,
+      "alighting": 40451,
+      "total": 81876,
+      "moving_average_7": 144325.14
+    },
+    {
+      "date": "2026-05-26",
+      "weekday": 1,
+      "boarding": 88118,
+      "alighting": 86167,
+      "total": 174285,
+      "moving_average_7": 143650.71
+    },
+    {
+      "date": "2026-05-27",
+      "weekday": 2,
+      "boarding": 90633,
+      "alighting": 88442,
+      "total": 179075,
+      "moving_average_7": 144319.86
+    },
+    {
+      "date": "2026-05-28",
+      "weekday": 3,
+      "boarding": 93004,
+      "alighting": 90870,
+      "total": 183874,
+      "moving_average_7": 144951.14
+    },
+    {
+      "date": "2026-05-29",
+      "weekday": 4,
+      "boarding": 96864,
+      "alighting": 95651,
+      "total": 192515,
+      "moving_average_7": 145029.86
+    },
+    {
+      "date": "2026-05-30",
+      "weekday": 5,
+      "boarding": 66323,
+      "alighting": 65207,
+      "total": 131530,
+      "moving_average_7": 145979.71
+    },
+    {
+      "date": "2026-05-31",
+      "weekday": 6,
+      "boarding": 38769,
+      "alighting": 37155,
+      "total": 75924,
+      "moving_average_7": 145582.71
+    },
+    {
+      "date": "2026-06-01",
+      "weekday": 0,
+      "boarding": 86885,
+      "alighting": 85426,
+      "total": 172311,
+      "moving_average_7": 158502.0
+    },
+    {
+      "date": "2026-06-02",
+      "weekday": 1,
+      "boarding": 92496,
+      "alighting": 91626,
+      "total": 184122,
+      "moving_average_7": 159907.29
+    },
+    {
+      "date": "2026-06-03",
+      "weekday": 2,
+      "boarding": 43480,
+      "alighting": 41976,
+      "total": 85456,
+      "moving_average_7": 146533.14
+    },
+    {
+      "date": "2026-06-04",
+      "weekday": 3,
+      "boarding": 88037,
+      "alighting": 86186,
+      "total": 174223,
+      "moving_average_7": 145154.43
+    },
+    {
+      "date": "2026-06-05",
+      "weekday": 4,
+      "boarding": 94577,
+      "alighting": 93115,
+      "total": 187692,
+      "moving_average_7": 144465.43
+    },
+    {
+      "date": "2026-06-06",
+      "weekday": 5,
+      "boarding": 51290,
+      "alighting": 50868,
+      "total": 102158,
+      "moving_average_7": 140269.43
+    },
+    {
+      "date": "2026-06-07",
+      "weekday": 6,
+      "boarding": 35572,
+      "alighting": 34166,
+      "total": 69738,
+      "moving_average_7": 139385.71
+    },
+    {
+      "date": "2026-06-08",
+      "weekday": 0,
+      "boarding": 87225,
+      "alighting": 85759,
+      "total": 172984,
+      "moving_average_7": 139481.86
+    },
+    {
+      "date": "2026-06-09",
+      "weekday": 1,
+      "boarding": 88800,
+      "alighting": 86882,
+      "total": 175682,
+      "moving_average_7": 138276.14
+    },
+    {
+      "date": "2026-06-10",
+      "weekday": 2,
+      "boarding": 90153,
+      "alighting": 87765,
+      "total": 177918,
+      "moving_average_7": 151485.0
+    },
+    {
+      "date": "2026-06-11",
+      "weekday": 3,
+      "boarding": 90875,
+      "alighting": 88514,
+      "total": 179389,
+      "moving_average_7": 152223.0
+    },
+    {
+      "date": "2026-06-12",
+      "weekday": 4,
+      "boarding": 94538,
+      "alighting": 93237,
+      "total": 187775,
+      "moving_average_7": 152234.86
+    },
+    {
+      "date": "2026-06-13",
+      "weekday": 5,
+      "boarding": 64921,
+      "alighting": 63984,
+      "total": 128905,
+      "moving_average_7": 156055.86
+    },
+    {
+      "date": "2026-06-14",
+      "weekday": 6,
+      "boarding": 37725,
+      "alighting": 36400,
+      "total": 74125,
+      "moving_average_7": 156682.57
+    },
+    {
+      "date": "2026-06-15",
+      "weekday": 0,
+      "boarding": 88577,
+      "alighting": 86697,
+      "total": 175274,
+      "moving_average_7": 157009.71
+    },
+    {
+      "date": "2026-06-16",
+      "weekday": 1,
+      "boarding": 90641,
+      "alighting": 88204,
+      "total": 178845,
+      "moving_average_7": 157461.57
+    },
+    {
+      "date": "2026-06-17",
+      "weekday": 2,
+      "boarding": 90908,
+      "alighting": 88627,
+      "total": 179535,
+      "moving_average_7": 157692.57
+    },
+    {
+      "date": "2026-06-18",
+      "weekday": 3,
+      "boarding": 93111,
+      "alighting": 90455,
+      "total": 183566,
+      "moving_average_7": 158289.29
+    },
+    {
+      "date": "2026-06-19",
+      "weekday": 4,
+      "boarding": 96421,
+      "alighting": 94374,
+      "total": 190795,
+      "moving_average_7": 158720.71
+    },
+    {
+      "date": "2026-06-20",
+      "weekday": 5,
+      "boarding": 62555,
+      "alighting": 61303,
+      "total": 123858,
+      "moving_average_7": 157999.71
+    },
+    {
+      "date": "2026-06-21",
+      "weekday": 6,
+      "boarding": 39693,
+      "alighting": 37972,
+      "total": 77665,
+      "moving_average_7": 158505.43
+    },
+    {
+      "date": "2026-06-22",
+      "weekday": 0,
+      "boarding": 90946,
+      "alighting": 88829,
+      "total": 179775,
+      "moving_average_7": 159148.43
+    },
+    {
+      "date": "2026-06-23",
+      "weekday": 1,
+      "boarding": 94098,
+      "alighting": 91592,
+      "total": 185690,
+      "moving_average_7": 160126.29
+    },
+    {
+      "date": "2026-06-24",
+      "weekday": 2,
+      "boarding": 94303,
+      "alighting": 92158,
+      "total": 186461,
+      "moving_average_7": 161115.71
+    },
+    {
+      "date": "2026-06-25",
+      "weekday": 3,
+      "boarding": 94077,
+      "alighting": 91681,
+      "total": 185758,
+      "moving_average_7": 161428.86
+    },
+    {
+      "date": "2026-06-26",
+      "weekday": 4,
+      "boarding": 98456,
+      "alighting": 97498,
+      "total": 195954,
+      "moving_average_7": 162165.86
+    },
+    {
+      "date": "2026-06-27",
+      "weekday": 5,
+      "boarding": 67630,
+      "alighting": 66164,
+      "total": 133794,
+      "moving_average_7": 163585.29
+    },
+    {
+      "date": "2026-06-28",
+      "weekday": 6,
+      "boarding": 40248,
+      "alighting": 38476,
+      "total": 78724,
+      "moving_average_7": 163736.57
+    },
+    {
+      "date": "2026-06-29",
+      "weekday": 0,
+      "boarding": 89909,
+      "alighting": 87730,
+      "total": 177639,
+      "moving_average_7": 163431.43
+    },
+    {
+      "date": "2026-06-30",
+      "weekday": 1,
+      "boarding": 92064,
+      "alighting": 89809,
+      "total": 181873,
+      "moving_average_7": 162886.14
+    },
+    {
+      "date": "2026-07-01",
+      "weekday": 2,
+      "boarding": 91162,
+      "alighting": 89120,
+      "total": 180282,
+      "moving_average_7": 162003.43
+    },
+    {
+      "date": "2026-07-02",
+      "weekday": 3,
+      "boarding": 93311,
+      "alighting": 90325,
+      "total": 183636,
+      "moving_average_7": 161700.29
+    },
+    {
+      "date": "2026-07-03",
+      "weekday": 4,
+      "boarding": 97675,
+      "alighting": 96320,
+      "total": 193995,
+      "moving_average_7": 161420.43
+    },
+    {
+      "date": "2026-07-04",
+      "weekday": 5,
+      "boarding": 65030,
+      "alighting": 59728,
+      "total": 124758,
+      "moving_average_7": 160129.57
+    },
+    {
+      "date": "2026-07-05",
+      "weekday": 6,
+      "boarding": 38171,
+      "alighting": 34499,
+      "total": 72670,
+      "moving_average_7": 159264.71
+    },
+    {
+      "date": "2026-07-06",
+      "weekday": 0,
+      "boarding": 90690,
+      "alighting": 83372,
+      "total": 174062,
+      "moving_average_7": 158753.71
+    },
+    {
+      "date": "2026-07-07",
+      "weekday": 1,
+      "boarding": 94450,
+      "alighting": 87193,
+      "total": 181643,
+      "moving_average_7": 158720.86
+    },
+    {
+      "date": "2026-07-08",
+      "weekday": 2,
+      "boarding": 91265,
+      "alighting": 84443,
+      "total": 175708,
+      "moving_average_7": 158067.43
+    },
+    {
+      "date": "2026-07-09",
+      "weekday": 3,
+      "boarding": 92148,
+      "alighting": 84672,
+      "total": 176820,
+      "moving_average_7": 157093.71
+    },
+    {
+      "date": "2026-07-10",
+      "weekday": 4,
+      "boarding": 98042,
+      "alighting": 91283,
+      "total": 189325,
+      "moving_average_7": 156426.57
+    },
+    {
+      "date": "2026-07-11",
+      "weekday": 5,
+      "boarding": 69954,
+      "alighting": 64144,
+      "total": 134098,
+      "moving_average_7": 157760.86
+    },
+    {
+      "date": "2026-07-12",
+      "weekday": 6,
+      "boarding": 43613,
+      "alighting": 38904,
+      "total": 82517,
+      "moving_average_7": 159167.57
+    },
+    {
+      "date": "2026-07-13",
+      "weekday": 0,
+      "boarding": 90585,
+      "alighting": 83561,
+      "total": 174146,
+      "moving_average_7": 159179.57
+    },
+    {
+      "date": "2026-07-14",
+      "weekday": 1,
+      "boarding": 92046,
+      "alighting": 83912,
+      "total": 175958,
+      "moving_average_7": 158367.43
+    },
+    {
+      "date": "2026-07-15",
+      "weekday": 2,
+      "boarding": 91238,
+      "alighting": 84322,
+      "total": 175560,
+      "moving_average_7": 158346.29
+    },
+    {
+      "date": "2026-07-16",
+      "weekday": 3,
+      "boarding": 96891,
+      "alighting": 89486,
+      "total": 186377,
+      "moving_average_7": 159711.57
+    },
+    {
+      "date": "2026-07-17",
+      "weekday": 4,
+      "boarding": 49464,
+      "alighting": 45290,
+      "total": 94754,
+      "moving_average_7": 146201.43
+    },
+    {
+      "date": "2026-07-18",
+      "weekday": 5,
+      "boarding": 55113,
+      "alighting": 49822,
+      "total": 104935,
+      "moving_average_7": 142035.29
+    },
+    {
+      "date": "2026-07-19",
+      "weekday": 6,
+      "boarding": 36822,
+      "alighting": 32796,
+      "total": 69618,
+      "moving_average_7": 140192.57
+    },
+    {
+      "date": "2026-07-20",
+      "weekday": 0,
+      "boarding": 88505,
+      "alighting": 80886,
+      "total": 169391,
+      "moving_average_7": 139513.29
+    },
+    {
+      "date": "2026-07-21",
+      "weekday": 1,
+      "boarding": 91098,
+      "alighting": 83602,
+      "total": 174700,
+      "moving_average_7": 139333.57
+    },
+    {
+      "date": "2026-07-22",
+      "weekday": 2,
+      "boarding": 91640,
+      "alighting": 88631,
+      "total": 180271,
+      "moving_average_7": 140006.57
+    },
+    {
+      "date": "2026-07-23",
+      "weekday": 3,
+      "boarding": 93007,
+      "alighting": 90722,
+      "total": 183729,
+      "moving_average_7": 139628.29
+    },
+    {
+      "date": "2026-07-24",
+      "weekday": 4,
+      "boarding": 97756,
+      "alighting": 96724,
+      "total": 194480,
+      "moving_average_7": 153874.86
+    },
+    {
+      "date": "2026-07-25",
+      "weekday": 5,
+      "boarding": 64323,
+      "alighting": 62759,
+      "total": 127082,
+      "moving_average_7": 157038.71
+    },
+    {
+      "date": "2026-07-26",
+      "weekday": 6,
+      "boarding": 42787,
+      "alighting": 40573,
+      "total": 83360,
+      "moving_average_7": 159001.86
+    },
+    {
+      "date": "2026-07-27",
+      "weekday": 0,
+      "boarding": 89231,
+      "alighting": 87032,
+      "total": 176263,
+      "moving_average_7": 159983.57
+    },
+    {
+      "date": "2026-07-28",
+      "weekday": 1,
+      "boarding": 90889,
+      "alighting": 88517,
+      "total": 179406,
+      "moving_average_7": 160655.86
+    },
+    {
+      "date": "2026-07-29",
+      "weekday": 2,
+      "boarding": 90791,
+      "alighting": 88431,
+      "total": 179222,
+      "moving_average_7": 160506.0
+    },
+    {
+      "date": "2026-07-30",
+      "weekday": 3,
+      "boarding": 90831,
+      "alighting": 88915,
+      "total": 179746,
+      "moving_average_7": 159937.0
+    },
+    {
+      "date": "2026-07-31",
+      "weekday": 4,
+      "boarding": 92039,
+      "alighting": 90526,
+      "total": 182565,
+      "moving_average_7": 158234.86
+    },
+    {
+      "date": "2026-08-01",
+      "weekday": 5,
+      "boarding": 60349,
+      "alighting": 58765,
+      "total": 119114,
+      "moving_average_7": 157096.57
+    },
+    {
+      "date": "2026-08-02",
+      "weekday": 6,
+      "boarding": 35258,
+      "alighting": 34215,
+      "total": 69473,
+      "moving_average_7": 155112.71
+    },
+    {
+      "date": "2026-08-03",
+      "weekday": 0,
+      "boarding": 88015,
+      "alighting": 85574,
+      "total": 173589,
+      "moving_average_7": 154730.71
+    },
+    {
+      "date": "2026-08-04",
+      "weekday": 1,
+      "boarding": 88526,
+      "alighting": 86524,
+      "total": 175050,
+      "moving_average_7": 154108.43
+    },
+    {
+      "date": "2026-08-05",
+      "weekday": 2,
+      "boarding": 88646,
+      "alighting": 85896,
+      "total": 174542,
+      "moving_average_7": 153439.86
+    },
+    {
+      "date": "2026-08-06",
+      "weekday": 3,
+      "boarding": 88986,
+      "alighting": 86335,
+      "total": 175321,
+      "moving_average_7": 152807.71
+    },
+    {
+      "date": "2026-08-07",
+      "weekday": 4,
+      "boarding": 91685,
+      "alighting": 90270,
+      "total": 181955,
+      "moving_average_7": 152720.57
+    },
+    {
+      "date": "2026-08-08",
+      "weekday": 5,
+      "boarding": 59254,
+      "alighting": 57540,
+      "total": 116794,
+      "moving_average_7": 152389.14
+    },
+    {
+      "date": "2026-08-09",
+      "weekday": 6,
+      "boarding": 36783,
+      "alighting": 34763,
+      "total": 71546,
+      "moving_average_7": 152685.29
+    },
+    {
+      "date": "2026-08-10",
+      "weekday": 0,
+      "boarding": 90563,
+      "alighting": 88055,
+      "total": 178618,
+      "moving_average_7": 153403.71
+    },
+    {
+      "date": "2026-08-11",
+      "weekday": 1,
+      "boarding": 92524,
+      "alighting": 89828,
+      "total": 182352,
+      "moving_average_7": 154446.86
+    },
+    {
+      "date": "2026-08-12",
+      "weekday": 2,
+      "boarding": 92805,
+      "alighting": 90015,
+      "total": 182820,
+      "moving_average_7": 155629.43
+    },
+    {
+      "date": "2026-08-13",
+      "weekday": 3,
+      "boarding": 93367,
+      "alighting": 90685,
+      "total": 184052,
+      "moving_average_7": 156876.71
+    },
+    {
+      "date": "2026-08-14",
+      "weekday": 4,
+      "boarding": 92570,
+      "alighting": 90978,
+      "total": 183548,
+      "moving_average_7": 157104.29
+    },
+    {
+      "date": "2026-08-15",
+      "weekday": 5,
+      "boarding": 46216,
+      "alighting": 45900,
+      "total": 92116,
+      "moving_average_7": 153578.86
+    },
+    {
+      "date": "2026-08-16",
+      "weekday": 6,
+      "boarding": 34870,
+      "alighting": 34691,
+      "total": 69561,
+      "moving_average_7": 153295.29
+    },
+    {
+      "date": "2026-08-17",
+      "weekday": 0,
+      "boarding": 38856,
+      "alighting": 37445,
+      "total": 76301,
+      "moving_average_7": 138678.57
+    },
+    {
+      "date": "2026-08-18",
+      "weekday": 1,
+      "boarding": 88192,
+      "alighting": 85843,
+      "total": 174035,
+      "moving_average_7": 137490.43
+    },
+    {
+      "date": "2026-08-19",
+      "weekday": 2,
+      "boarding": 90066,
+      "alighting": 87874,
+      "total": 177940,
+      "moving_average_7": 136793.29
+    },
+    {
+      "date": "2026-08-20",
+      "weekday": 3,
+      "boarding": 91821,
+      "alighting": 89478,
+      "total": 181299,
+      "moving_average_7": 136400.0
+    },
+    {
+      "date": "2026-08-21",
+      "weekday": 4,
+      "boarding": 94789,
+      "alighting": 92977,
+      "total": 187766,
+      "moving_average_7": 137002.57
+    },
+    {
+      "date": "2026-08-22",
+      "weekday": 5,
+      "boarding": 63747,
+      "alighting": 61685,
+      "total": 125432,
+      "moving_average_7": 141762.0
+    },
+    {
+      "date": "2026-08-23",
+      "weekday": 6,
+      "boarding": 39668,
+      "alighting": 38144,
+      "total": 77812,
+      "moving_average_7": 142940.71
+    },
+    {
+      "date": "2026-08-24",
+      "weekday": 0,
+      "boarding": 88911,
+      "alighting": 86965,
+      "total": 175876,
+      "moving_average_7": 157165.71
+    },
+    {
+      "date": "2026-08-25",
+      "weekday": 1,
+      "boarding": 90882,
+      "alighting": 88862,
+      "total": 179744,
+      "moving_average_7": 157981.29
+    },
+    {
+      "date": "2026-08-26",
+      "weekday": 2,
+      "boarding": 89776,
+      "alighting": 87824,
+      "total": 177600,
+      "moving_average_7": 157932.71
+    },
+    {
+      "date": "2026-08-27",
+      "weekday": 3,
+      "boarding": 91481,
+      "alighting": 89451,
+      "total": 180932,
+      "moving_average_7": 157880.29
+    },
+    {
+      "date": "2026-08-28",
+      "weekday": 4,
+      "boarding": 94341,
+      "alighting": 92616,
+      "total": 186957,
+      "moving_average_7": 157764.71
+    },
+    {
+      "date": "2026-08-29",
+      "weekday": 5,
+      "boarding": 62786,
+      "alighting": 61555,
+      "total": 124341,
+      "moving_average_7": 157608.86
+    },
+    {
+      "date": "2026-08-30",
+      "weekday": 6,
+      "boarding": 38283,
+      "alighting": 37204,
+      "total": 75487,
+      "moving_average_7": 157276.71
+    },
+    {
+      "date": "2026-08-31",
+      "weekday": 0,
+      "boarding": 84667,
+      "alighting": 82481,
+      "total": 167148,
+      "moving_average_7": 156029.86
+    },
+    {
+      "date": "2026-09-01",
+      "weekday": 1,
+      "boarding": 86570,
+      "alighting": 85059,
+      "total": 171629,
+      "moving_average_7": 154870.57
+    },
+    {
+      "date": "2026-09-02",
+      "weekday": 2,
+      "boarding": 89771,
+      "alighting": 87796,
+      "total": 177567,
+      "moving_average_7": 154865.86
+    },
+    {
+      "date": "2026-09-03",
+      "weekday": 3,
+      "boarding": 91366,
+      "alighting": 89470,
+      "total": 180836,
+      "moving_average_7": 154852.14
+    },
+    {
+      "date": "2026-09-04",
+      "weekday": 4,
+      "boarding": 96648,
+      "alighting": 95018,
+      "total": 191666,
+      "moving_average_7": 155524.86
+    },
+    {
+      "date": "2026-09-05",
+      "weekday": 5,
+      "boarding": 70597,
+      "alighting": 68650,
+      "total": 139247,
+      "moving_average_7": 157654.29
+    },
+    {
+      "date": "2026-09-06",
+      "weekday": 6,
+      "boarding": 43129,
+      "alighting": 41900,
+      "total": 85029,
+      "moving_average_7": 159017.43
+    },
+    {
+      "date": "2026-09-07",
+      "weekday": 0,
+      "boarding": 87752,
+      "alighting": 86168,
+      "total": 173920,
+      "moving_average_7": 159984.86
+    },
+    {
+      "date": "2026-09-08",
+      "weekday": 1,
+      "boarding": 90031,
+      "alighting": 88386,
+      "total": 178417,
+      "moving_average_7": 160954.57
+    },
+    {
+      "date": "2026-09-09",
+      "weekday": 2,
+      "boarding": 90180,
+      "alighting": 87926,
+      "total": 178106,
+      "moving_average_7": 161031.57
+    },
+    {
+      "date": "2026-09-10",
+      "weekday": 3,
+      "boarding": 91134,
+      "alighting": 88890,
+      "total": 180024,
+      "moving_average_7": 160915.57
+    },
+    {
+      "date": "2026-09-11",
+      "weekday": 4,
+      "boarding": 95564,
+      "alighting": 94520,
+      "total": 190084,
+      "moving_average_7": 160689.57
+    },
+    {
+      "date": "2026-09-12",
+      "weekday": 5,
+      "boarding": 67186,
+      "alighting": 66402,
+      "total": 133588,
+      "moving_average_7": 159881.14
+    },
+    {
+      "date": "2026-09-13",
+      "weekday": 6,
+      "boarding": 39277,
+      "alighting": 38596,
+      "total": 77873,
+      "moving_average_7": 158858.86
+    },
+    {
+      "date": "2026-09-14",
+      "weekday": 0,
+      "boarding": 87599,
+      "alighting": 85512,
+      "total": 173111,
+      "moving_average_7": 158743.29
+    },
+    {
+      "date": "2026-09-15",
+      "weekday": 1,
+      "boarding": 89983,
+      "alighting": 87948,
+      "total": 177931,
+      "moving_average_7": 158673.86
+    },
+    {
+      "date": "2026-09-16",
+      "weekday": 2,
+      "boarding": 90888,
+      "alighting": 88433,
+      "total": 179321,
+      "moving_average_7": 158847.43
+    },
+    {
+      "date": "2026-09-17",
+      "weekday": 3,
+      "boarding": 91550,
+      "alighting": 89110,
+      "total": 180660,
+      "moving_average_7": 158938.29
+    },
+    {
+      "date": "2026-09-18",
+      "weekday": 4,
+      "boarding": 97548,
+      "alighting": 95889,
+      "total": 193437,
+      "moving_average_7": 159417.29
+    },
+    {
+      "date": "2026-09-19",
+      "weekday": 5,
+      "boarding": 68618,
+      "alighting": 68114,
+      "total": 136732,
+      "moving_average_7": 159866.43
+    },
+    {
+      "date": "2026-09-20",
+      "weekday": 6,
+      "boarding": 41231,
+      "alighting": 40130,
+      "total": 81361,
+      "moving_average_7": 160364.71
+    },
+    {
+      "date": "2026-09-21",
+      "weekday": 0,
+      "boarding": 90216,
+      "alighting": 88462,
+      "total": 178678,
+      "moving_average_7": 161160.0
+    },
+    {
+      "date": "2026-09-22",
+      "weekday": 1,
+      "boarding": 89814,
+      "alighting": 87908,
+      "total": 177722,
+      "moving_average_7": 161130.14
+    },
+    {
+      "date": "2026-09-23",
+      "weekday": 2,
+      "boarding": 86665,
+      "alighting": 85079,
+      "total": 171744,
+      "moving_average_7": 160047.71
+    },
+    {
+      "date": "2026-09-24",
+      "weekday": 3,
+      "boarding": 30373,
+      "alighting": 29935,
+      "total": 60308,
+      "moving_average_7": 142854.57
+    },
+    {
+      "date": "2026-09-25",
+      "weekday": 4,
+      "boarding": 18502,
+      "alighting": 18429,
+      "total": 36931,
+      "moving_average_7": 120496.57
+    },
+    {
+      "date": "2026-09-26",
+      "weekday": 5,
+      "boarding": 29495,
+      "alighting": 29749,
+      "total": 59244,
+      "moving_average_7": 109426.86
+    },
+    {
+      "date": "2026-09-27",
+      "weekday": 6,
+      "boarding": 30941,
+      "alighting": 30492,
+      "total": 61433,
+      "moving_average_7": 106580.0
+    },
+    {
+      "date": "2026-09-28",
+      "weekday": 0,
+      "boarding": 82891,
+      "alighting": 81175,
+      "total": 164066,
+      "moving_average_7": 104492.57
+    },
+    {
+      "date": "2026-09-29",
+      "weekday": 1,
+      "boarding": 88856,
+      "alighting": 87155,
+      "total": 176011,
+      "moving_average_7": 104248.14
+    },
+    {
+      "date": "2026-09-30",
+      "weekday": 2,
+      "boarding": 89284,
+      "alighting": 86759,
+      "total": 176043,
+      "moving_average_7": 104862.29
+    },
+    {
+      "date": "2026-10-01",
+      "weekday": 3,
+      "boarding": 89719,
+      "alighting": 87731,
+      "total": 177450,
+      "moving_average_7": 121596.86
+    },
+    {
+      "date": "2026-10-02",
+      "weekday": 4,
+      "boarding": 94057,
+      "alighting": 93779,
+      "total": 187836,
+      "moving_average_7": 143154.71
+    },
+    {
+      "date": "2026-10-03",
+      "weekday": 5,
+      "boarding": 55356,
+      "alighting": 55287,
+      "total": 110643,
+      "moving_average_7": 150497.43
+    },
+    {
+      "date": "2026-10-04",
+      "weekday": 6,
+      "boarding": 40354,
+      "alighting": 40075,
+      "total": 80429,
+      "moving_average_7": 153211.14
+    },
+    {
+      "date": "2026-10-05",
+      "weekday": 0,
+      "boarding": 42106,
+      "alighting": 41146,
+      "total": 83252,
+      "moving_average_7": 141666.29
+    },
+    {
+      "date": "2026-10-06",
+      "weekday": 1,
+      "boarding": 88194,
+      "alighting": 86687,
+      "total": 174881,
+      "moving_average_7": 141504.86
+    },
+    {
+      "date": "2026-10-07",
+      "weekday": 2,
+      "boarding": 88738,
+      "alighting": 86531,
+      "total": 175269,
+      "moving_average_7": 141394.29
+    },
+    {
+      "date": "2026-10-08",
+      "weekday": 3,
+      "boarding": 91588,
+      "alighting": 90335,
+      "total": 181923,
+      "moving_average_7": 142033.29
+    },
+    {
+      "date": "2026-10-09",
+      "weekday": 4,
+      "boarding": 48529,
+      "alighting": 47934,
+      "total": 96463,
+      "moving_average_7": 128980.0
+    },
+    {
+      "date": "2026-10-10",
+      "weekday": 5,
+      "boarding": 59055,
+      "alighting": 57673,
+      "total": 116728,
+      "moving_average_7": 129849.29
+    },
+    {
+      "date": "2026-10-11",
+      "weekday": 6,
+      "boarding": 36614,
+      "alighting": 34916,
+      "total": 71530,
+      "moving_average_7": 128578.0
+    },
+    {
+      "date": "2026-10-12",
+      "weekday": 0,
+      "boarding": 86336,
+      "alighting": 84542,
+      "total": 170878,
+      "moving_average_7": 141096.0
+    },
+    {
+      "date": "2026-10-13",
+      "weekday": 1,
+      "boarding": 86701,
+      "alighting": 85148,
+      "total": 171849,
+      "moving_average_7": 140662.86
+    },
+    {
+      "date": "2026-10-14",
+      "weekday": 2,
+      "boarding": 88947,
+      "alighting": 86696,
+      "total": 175643,
+      "moving_average_7": 140716.29
+    },
+    {
+      "date": "2026-10-15",
+      "weekday": 3,
+      "boarding": 88898,
+      "alighting": 87139,
+      "total": 176037,
+      "moving_average_7": 139875.43
+    },
+    {
+      "date": "2026-10-16",
+      "weekday": 4,
+      "boarding": 93679,
+      "alighting": 93260,
+      "total": 186939,
+      "moving_average_7": 152800.57
+    },
+    {
+      "date": "2026-10-17",
+      "weekday": 5,
+      "boarding": 64543,
+      "alighting": 63205,
+      "total": 127748,
+      "moving_average_7": 154374.86
+    },
+    {
+      "date": "2026-10-18",
+      "weekday": 6,
+      "boarding": 35126,
+      "alighting": 33606,
+      "total": 68732,
+      "moving_average_7": 153975.14
+    },
+    {
+      "date": "2026-10-19",
+      "weekday": 0,
+      "boarding": 85794,
+      "alighting": 84021,
+      "total": 169815,
+      "moving_average_7": 153823.29
+    },
+    {
+      "date": "2026-10-20",
+      "weekday": 1,
+      "boarding": 87974,
+      "alighting": 86218,
+      "total": 174192,
+      "moving_average_7": 154158.0
+    },
+    {
+      "date": "2026-10-21",
+      "weekday": 2,
+      "boarding": 86537,
+      "alighting": 85034,
+      "total": 171571,
+      "moving_average_7": 153576.29
+    },
+    {
+      "date": "2026-10-22",
+      "weekday": 3,
+      "boarding": 88236,
+      "alighting": 86666,
+      "total": 174902,
+      "moving_average_7": 153414.14
+    },
+    {
+      "date": "2026-10-23",
+      "weekday": 4,
+      "boarding": 92776,
+      "alighting": 92405,
+      "total": 185181,
+      "moving_average_7": 153163.0
+    },
+    {
+      "date": "2026-10-24",
+      "weekday": 5,
+      "boarding": 62828,
+      "alighting": 61770,
+      "total": 124598,
+      "moving_average_7": 152713.0
+    },
+    {
+      "date": "2026-10-25",
+      "weekday": 6,
+      "boarding": 38628,
+      "alighting": 37319,
+      "total": 75947,
+      "moving_average_7": 153743.71
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": 0,
+      "boarding": 85602,
+      "alighting": 84165,
+      "total": 169767,
+      "moving_average_7": 153736.86
+    },
+    {
+      "date": "2026-10-27",
+      "weekday": 1,
+      "boarding": 88221,
+      "alighting": 86734,
+      "total": 174955,
+      "moving_average_7": 153845.86
+    },
+    {
+      "date": "2026-10-28",
+      "weekday": 2,
+      "boarding": 88629,
+      "alighting": 86558,
+      "total": 175187,
+      "moving_average_7": 154362.43
+    },
+    {
+      "date": "2026-10-29",
+      "weekday": 3,
+      "boarding": 88328,
+      "alighting": 86281,
+      "total": 174609,
+      "moving_average_7": 154320.57
+    },
+    {
+      "date": "2026-10-30",
+      "weekday": 4,
+      "boarding": 92678,
+      "alighting": 92226,
+      "total": 184904,
+      "moving_average_7": 154281.0
+    },
+    {
+      "date": "2026-10-31",
+      "weekday": 5,
+      "boarding": 64730,
+      "alighting": 63370,
+      "total": 128100,
+      "moving_average_7": 154781.29
+    }
+  ],
+  "provenance": {
+    "provider": "서울특별시",
+    "name": "서울시 지하철호선별 역별 승하차 인원 정보",
+    "url": "https://data.seoul.go.kr/dataList/OA-12914/F/1/datasetView.do",
+    "license": "이용허락범위 제한 없음",
+    "source_files": [
+      {
+        "file": "CARD_SUBWAY_MONTH_202601.csv",
+        "sha256": "3b8daafa5d40947094d823adc493ab8d3cf6fba5671acf7d90d3f8fbb87597c0"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202602.csv",
+        "sha256": "60ab401342be1038e01f0a684fc2cc08fe9302a2df81a38812c3890aae11fb81"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202603.csv",
+        "sha256": "312f42caf767d68ce64d60a125dbfd0c69b8d42c83e58ad29d42b4306b528003"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202604.csv",
+        "sha256": "4c9a8c0f6b8d500ad69c22f2d86f1544e229f59c020239f60c2ddf721594f04f"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202605.csv",
+        "sha256": "edcc0c504d0ec9a91e24865cd640f901629043670425ce15bce8ee1487330315"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202606.csv",
+        "sha256": "26fc2c8905d5f7c81fa1f14a966dca57471e8a6d464b82c416f1810786ec5598"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202607.csv",
+        "sha256": "021476345c07ed45510ca2540cddcfbd32177147bf06a87f281acac942077350"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202608.csv",
+        "sha256": "1db9c1b857136042125a7c2cf82b9525f96163344543d1f90f78d1a507f0ade4"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202609.csv",
+        "sha256": "cd2409a08edb68055343b598fee7cf14745522d090ddc40179b267feb34c192f"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202610.csv",
+        "sha256": "dca434c3b966c171697f35999ac9fbb54a258225ccb829f3c5082663fe89eb02"
+      }
+    ],
+    "encoding": "UTF-8 BOM",
+    "raw_selected_rows": 304,
+    "checked_date": "2026-12-07",
+    "availability": "공식 월별 원본 파일 기준 2026년 1~10월. 실시간 또는 2026년 전체 자료가 아님. 11~12월은 미포함.",
+    "missing_days": 0,
+    "duplicate_rows": 0,
+    "invalid_values": 0,
+    "processing": "단일 데이터셋 OA-12914의 월별 원본 10개에서 2호선·강남 정확히 일치하는 행만 선택. 일별 승차총승객수+하차총승객수. 이상치 임의 삭제·결측값 보간 없음.",
+    "weekday_definition": "월~금 / 토~일. 공휴일을 별도 분류하지 않음."
+  }
+}

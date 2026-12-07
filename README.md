@@ -1,0 +1,60 @@
+# 강남역 장사 도우미
+
+강남역 주변 가게 사장님이 이용객 변화에 근거해 행사·영업 계획을 준비할 수 있는 웹 서비스입니다. **2026년 1월 1일~10월 31일, 2호선 강남역 304일**을 분석합니다. 신분당선은 포함하지 않습니다.
+
+## 현재 사용 가능한 기능
+- 월별 하루 평균, 요일별 하루 평균, 평일·주말 비교 그래프
+- 월별 필터, 날짜 구간의 합계·평균 조회
+- 예시 질문과 정해진 질문 형식에 답하는 데이터 조회 모드
+- 브라우저 대화 저장·복원·삭제, 일별 CSV 내려받기
+- Python FastAPI 서버와 선택적 Gemini 함수 호출 연결 코드
+
+**현재 AI 연결용 키가 없으므로 자유로운 AI 대화와 실제 LLM 함수 호출은 아직 검증하지 않았습니다. 데이터 조회 모드는 LLM 답변을 가장하지 않습니다.** 과제 최종 제출 완료 상태가 아닙니다.
+
+## 화면 실행
+Python 3.12 이상에서:
+```bash
+python -m venv .venv
+# Windows PowerShell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8765
+```
+브라우저에서 http://127.0.0.1:8765/ 에 접속합니다. 이미 의존성이 설치된 Windows 환경에서는 `start.ps1`을 실행할 수 있습니다.
+
+macOS/Linux는 `.venv/bin/python`을 사용합니다.
+
+## 배포 상태
+GitHub 저장소와 GitHub Pages 게시 주소는 저장소 생성·배포 확인 후 여기에 기록합니다. 현재 로컬 화면만 실행 확인되었습니다.
+`.github/workflows/pages.yml`은 GitHub Pages 설정에서 빌드 소스를 GitHub Actions로 선택하면 `main`에 푸시할 때 `dist/`를 게시합니다. GitHub Pages는 **데이터 화면만** 제공하며 Python 서버·외부 AI는 실행하지 않습니다. 최종 과제에는 Python 서버와 화면을 함께 제공하는 별도 배포가 필요합니다.
+
+## 데이터 출처와 범위
+- 제공: 서울특별시, 교통실 교통기획관 교통정책과
+- 이름: [서울시 지하철호선별 역별 승하차 인원 정보 (OA-12914)](https://data.seoul.go.kr/dataList/OA-12914/F/1/datasetView.do)
+- 이용 조건: 공식 페이지의 **이용허락범위 제한 없음**, 무료. 원본·가공 자료에 출처를 표기합니다.
+- 원본: 같은 데이터셋의 `CARD_SUBWAY_MONTH_202601.csv`~`CARD_SUBWAY_MONTH_202610.csv` 10개
+- 2026-12-07 확인 당시 다운로드 가능한 월별 파일의 최신 범위인 **1~10월**을 사용했습니다. 일별 API의 최신 갱신일과 월별 파일의 실제 수록 기간은 다릅니다. 11~12월을 0건으로 채우거나 2026년 전체라고 표시하지 않습니다.
+- 한 사람이 왕복하면 중복 집계됩니다. 승차+하차는 고유 방문자 수, 상권 전체 유동인구, 개별 가게 매출이 아닙니다.
+- 원본은 `data/raw/`에 그대로 보존합니다. 파일별 SHA-256은 `data/provenance.json`에 기록합니다.
+
+## 재생성·검증
+```bash
+node download-data.mjs
+python analyze.py
+python verify.py
+```
+다운로더는 이미 받은 원본을 덮어쓰지 않습니다. Python 분석은 표준 라이브러리만 사용합니다. 정제 결과는 `data/gangnam_daily.csv`, 수치 요약은 `data/summary.json`, 화면용 자료는 `dist/dataset.json`입니다. `trend`와 `observations`는 같은 연도의 기존 수동 서술을 유지하므로 원본이 변경되면 재검토해야 합니다.
+
+분석 질문, 정제 기준, 관찰 3개, 한계 3개와 그래프는 [분석 노트](analysis/분석노트.md)를 확인하세요. [기획서](기획서.md), [제작 검증 기록](제작검증기록.md)도 포함합니다.
+
+## AI 연결 준비
+서버 환경변수 이름은 `GEMINI_API_KEY`, `GEMINI_MODEL`입니다. **실제 키는 저장소나 브라우저 코드에 넣지 않습니다.** `.env.example`은 이름만 보여주는 예시이며 앱은 `.env`를 자동으로 읽지 않습니다. 실행 환경 또는 배포 설정에서 변수를 지정하세요.
+
+모델은 아직 선택·연결하지 않았습니다. 발급한 계정에서 이용 가능하고 함수 호출을 지원하는 모델 이름을 `GEMINI_MODEL`에 설정해야 합니다. 설정 후 실제 응답·함수 호출·요금 및 한도를 확인해야 합니다. 구현 참고: [Gemini 함수 호출 공식 안내](https://ai.google.dev/gemini-api/docs/function-calling).
+
+## API
+- `GET /api/status`: AI 설정 여부
+- `GET /api/period?start=2026-03-01&end=2026-03-07`: 양 끝 날짜를 포함한 합계·평균
+- `POST /api/chat`: 설정된 경우에만 실제 LLM 호출. 실패 시 오류를 반환합니다.
+
+대화는 현재 브라우저의 localStorage에 저장하며 서버 데이터베이스에는 저장하지 않습니다. 개인 정보나 영업 비밀은 입력하지 마세요.
+

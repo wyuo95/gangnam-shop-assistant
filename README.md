@@ -24,7 +24,9 @@ python -m venv .venv
 macOS/Linux는 `.venv/bin/python`을 사용합니다.
 
 ## 배포 상태
-GitHub 저장소와 GitHub Pages 게시 주소는 저장소 생성·배포 확인 후 여기에 기록합니다. 현재 로컬 화면만 실행 확인되었습니다.
+- 공개 화면: https://wyuo95.github.io/gangnam-shop-assistant/
+- GitHub 저장소: https://github.com/wyuo95/gangnam-shop-assistant
+- 2026-12-07 GitHub Pages 배포 성공 및 공개 화면에서 2026년 2월 조회(합계 4,078,932건, 하루 평균 145,676.14건)를 확인했습니다.
 `.github/workflows/pages.yml`은 GitHub Pages 설정에서 빌드 소스를 GitHub Actions로 선택하면 `main`에 푸시할 때 `dist/`를 게시합니다. GitHub Pages는 **데이터 화면만** 제공하며 Python 서버·외부 AI는 실행하지 않습니다. 최종 과제에는 Python 서버와 화면을 함께 제공하는 별도 배포가 필요합니다.
 
 ## 데이터 출처와 범위

@@ -9,7 +9,7 @@
 - 브라우저 대화 저장·복원·삭제, 일별 CSV 내려받기
 - Python FastAPI 서버와 선택적 Gemini 함수 호출 연결 코드
 
-**현재 AI 연결용 키가 없으므로 자유로운 AI 대화와 실제 LLM 함수 호출은 아직 검증하지 않았습니다. 데이터 조회 모드는 LLM 답변을 가장하지 않습니다.** 과제 최종 제출 완료 상태가 아닙니다.
+**Vercel에 화면과 Python 서버를 통합 배포했습니다. 새 API 키는 사용자가 Vercel 비밀 설정에 저장했으며, 재배포 인증과 실제 AI 답변 검증이 남아 있습니다.** 과제 최종 제출 완료 상태로 표시하지 않습니다.
 
 ## 화면 실행
 Python 3.12 이상에서:
@@ -24,10 +24,11 @@ python -m venv .venv
 macOS/Linux는 `.venv/bin/python`을 사용합니다.
 
 ## 배포 상태
-- 공개 화면: https://wyuo95.github.io/gangnam-shop-assistant/
+- 통합 서비스: https://gangnam-shop-assistant.vercel.app/
+- 정적 데이터 화면: https://wyuo95.github.io/gangnam-shop-assistant/
 - GitHub 저장소: https://github.com/wyuo95/gangnam-shop-assistant
 - 2026-12-07 GitHub Pages 배포 성공 및 공개 화면에서 2026년 2월 조회(합계 4,078,932건, 하루 평균 145,676.14건)를 확인했습니다.
-`.github/workflows/pages.yml`은 GitHub Pages 설정에서 빌드 소스를 GitHub Actions로 선택하면 `main`에 푸시할 때 `dist/`를 게시합니다. GitHub Pages는 **데이터 화면만** 제공하며 Python 서버·외부 AI는 실행하지 않습니다. 최종 과제에는 Python 서버와 화면을 함께 제공하는 별도 배포가 필요합니다.
+`.github/workflows/pages.yml`은 GitHub Pages 설정에서 빌드 소스를 GitHub Actions로 선택하면 `main`에 푸시할 때 `dist/`를 게시합니다. GitHub Pages는 **데이터 화면만** 제공하며 Python 서버·외부 AI는 실행하지 않습니다. Python 서버와 화면은 위 Vercel 주소에 함께 배포했습니다. Pages 주소는 AI 서버를 제공하지 않습니다.
 
 ## 데이터 출처와 범위
 - 제공: 서울특별시, 교통실 교통기획관 교통정책과
@@ -51,7 +52,7 @@ python verify.py
 ## AI 연결 준비
 서버 환경변수 이름은 `GEMINI_API_KEY`, `GEMINI_MODEL`입니다. **실제 키는 저장소나 브라우저 코드에 넣지 않습니다.** `.env.example`은 이름만 보여주는 예시이며 앱은 `.env`를 자동으로 읽지 않습니다. 실행 환경 또는 배포 설정에서 변수를 지정하세요.
 
-모델은 아직 선택·연결하지 않았습니다. 발급한 계정에서 이용 가능하고 함수 호출을 지원하는 모델 이름을 `GEMINI_MODEL`에 설정해야 합니다. 설정 후 실제 응답·함수 호출·요금 및 한도를 확인해야 합니다. 구현 참고: [Gemini 함수 호출 공식 안내](https://ai.google.dev/gemini-api/docs/function-calling).
+배포 모델 설정은 `gemini-3.5-flash-lite`입니다. 해당 계정의 실제 이용 가능 여부와 함수 호출 응답은 새 키 적용 후 검증해야 합니다. 설정 후 실제 응답·함수 호출·요금 및 한도를 확인해야 합니다. 구현 참고: [Gemini 함수 호출 공식 안내](https://ai.google.dev/gemini-api/docs/function-calling).
 
 ## API
 - `GET /api/status`: AI 설정 여부
@@ -60,13 +61,15 @@ python verify.py
 
 대화는 현재 브라우저의 localStorage에 저장하며 서버 데이터베이스에는 저장하지 않습니다. 개인 정보나 영업 비밀은 입력하지 마세요.
 
-## 통합 배포 준비 (2026-12-11)
+## 통합 배포 및 키 관리 (2026-12-11)
 Vercel에서 이 GitHub 저장소를 Import하고 프로젝트 루트를 저장소 루트로 지정한다. FastAPI 앱은 `app.py`이며 화면은 `dist/`에서 제공한다. `vercel.json`에 실행 시간 60초와 불필요한 원본·테스트 파일의 함수 묶음 제외를 설정했다. 원본 파일은 GitHub에 보존된다.
 
-배포 환경변수에 `GEMINI_API_KEY`와 `GEMINI_MODEL`을 설정한다. 키 값은 GitHub와 문서에 적지 않는다. 모델은 해당 키로 사용할 수 있고 함수 호출을 지원하는 실제 모델 이름을 확인해 지정한다. 현재 실제 모델은 미선정이며 실제 AI 검증은 완료되지 않았다.
+배포 환경변수에 `GEMINI_API_KEY`와 `GEMINI_MODEL`을 설정한다. 키 값은 GitHub와 문서에 적지 않는다. 모델은 해당 키로 사용할 수 있고 함수 호출을 지원하는 실제 모델 이름을 확인해 지정한다. 설정 모델은 `gemini-3.5-flash-lite`이며 실제 AI 검증은 아직 완료되지 않았다.
 
 `/api/health`는 서버 상태, `/api/status`는 연결 설정 유무를 반환한다. 설정이 있다는 것만으로 실제 AI 연결 성공을 보장하지 않는다. `/api/chat` 실제 응답까지 확인해야 한다. GitHub 연결 배포 후 main 변경 시 자동 배포되는지도 확인한다.
 
 대화는 브라우저에 저장된다. AI에는 최근 4회 질문의 함수 호출·결과를 포함한 검증 가능한 대화 상태를 전달한다. 상태는 24시간 후 만료되며, 키 또는 모델 변경 시 대화 지우기 후 다시 시작한다. API 실패를 정상 AI 답변으로 위장하지 않는다.
 
 추가 자동 검증: `python -m unittest discover -s tests -v`. 공급자 응답을 대체한 코드 테스트이며 실제 LLM 검증과 구분한다. GitHub Actions에서도 수치 대조·대화 처리·분석 재현을 검사한다.
+
+2026-12-11 첫 Production 배포 성공을 Vercel에서 확인했고 공개 화면에서 2026-03-01~2026-03-07 직접 조회 결과(합계 1,017,418건, 평균 145,345.43건)를 확인했습니다. 키 변경은 GitHub 파일 변경이 아니라 Vercel 비밀 설정 변경입니다. 저장 후 새 배포가 필요하며, 현재 재배포는 Vercel 이메일 인증 대기 상태입니다. 키 값은 이 저장소에 포함하지 않습니다.

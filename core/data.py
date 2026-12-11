@@ -8,6 +8,8 @@ DATA = json.loads((ROOT/'dist/dataset.json').read_text(encoding='utf-8'))
 def query_period(start: str, end: str):
     """Inclusive exact date range. Never silently truncate out-of-range requests."""
     first, last = date.fromisoformat(start), date.fromisoformat(end)
+    if first.isoformat() != start or last.isoformat() != end:
+        raise ValueError('날짜는 YYYY-MM-DD 형식이어야 합니다.')
     if first > last:
         raise ValueError('시작일은 종료일보다 늦을 수 없습니다.')
     if first < date(2026,1,1) or last > date(2026,10,31):

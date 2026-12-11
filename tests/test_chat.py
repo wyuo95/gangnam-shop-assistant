@@ -46,7 +46,7 @@ class ChatTests(unittest.TestCase):
             llm.chat('하루 평균도 알려줘',[], 'session1',first['state'])
             sent=json.loads(mocked.call_args.args[0].data)
         self.assertEqual(sent['contents'][2]['parts'][0]['functionResponse']['response']['sum'],1017418)
-        self.assertIn('46429896',sent['systemInstruction']['parts'][0]['text'])
+        self.assertIn('51012708',sent['systemInstruction']['parts'][0]['text'])
 
     def test_modified_or_other_session_state_rejected(self):
         with patch.object(llm,'urlopen',return_value=response([{'text':'답변'}])):
@@ -55,9 +55,9 @@ class ChatTests(unittest.TestCase):
             with self.assertRaises(RuntimeError): decode(token,session,'test-model')
 
     def test_unknown_period_returns_tool_error(self):
-        call={'functionCall':{'name':'query_period','args':{'start':'2026-11-01','end':'2026-11-07'}}}
+        call={'functionCall':{'name':'query_period','args':{'start':'2026-12-01','end':'2026-12-07'}}}
         with patch.object(llm,'urlopen',side_effect=[response([call]),response([{'text':'자료 없음'}])]):
-            result=llm.chat('11월',[],'a')
+            result=llm.chat('12월',[],'a')
         self.assertIn('error',result['tools'][0]['result'])
 
     def test_provider_failure_is_explicit(self):

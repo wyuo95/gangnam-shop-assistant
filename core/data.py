@@ -12,8 +12,9 @@ def query_period(start: str, end: str):
         raise ValueError('날짜는 YYYY-MM-DD 형식이어야 합니다.')
     if first > last:
         raise ValueError('시작일은 종료일보다 늦을 수 없습니다.')
-    if first < date(2026,1,1) or last > date(2026,10,31):
-        raise ValueError('자료가 없습니다. 2026-01-01부터 2026-10-31까지만 조회할 수 있습니다.')
+    period = DATA["summary"]["period"]
+    if start < period["start"] or end > period["end"]:
+        raise ValueError(f'자료가 없습니다. {period["start"]}부터 {period["end"]}까지만 조회할 수 있습니다.')
     rows = [r for r in DATA['daily'] if start <= r['date'] <= end]
     if not rows:
         raise ValueError('해당 기간에 자료가 없습니다.')

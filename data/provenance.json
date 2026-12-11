@@ -43,15 +43,19 @@
     {
       "file": "CARD_SUBWAY_MONTH_202610.csv",
       "sha256": "dca434c3b966c171697f35999ac9fbb54a258225ccb829f3c5082663fe89eb02"
+    },
+    {
+      "file": "CARD_SUBWAY_MONTH_202611.csv",
+      "sha256": "9280ebb9fb64ce25353f7520b6a044bae28b30d29ae1b73777db1085c0b63298"
     }
   ],
   "encoding": "UTF-8 BOM",
-  "raw_selected_rows": 304,
-  "checked_date": "2026-12-07",
-  "availability": "공식 월별 원본 파일 기준 2026년 1~10월. 실시간 또는 2026년 전체 자료가 아님. 11~12월은 미포함.",
+  "raw_selected_rows": 334,
+  "checked_date": "2026-12-11",
+  "availability": "공식 월별 원본 파일 기준 2026년 1~11월. 실시간 또는 2026년 전체 자료가 아님. 12월은 미포함.",
   "missing_days": 0,
   "duplicate_rows": 0,
   "invalid_values": 0,
-  "processing": "단일 데이터셋 OA-12914의 월별 원본 10개에서 2호선·강남 정확히 일치하는 행만 선택. 일별 승차총승객수+하차총승객수. 이상치 임의 삭제·결측값 보간 없음.",
+  "processing": "단일 데이터셋 OA-12914의 월별 원본 11개에서 2호선·강남 정확히 일치하는 행만 선택. 일별 승차총승객수+하차총승객수. 이상치 임의 삭제·결측값 보간 없음.",
   "weekday_definition": "월~금 / 토~일. 공휴일을 별도 분류하지 않음."
 }

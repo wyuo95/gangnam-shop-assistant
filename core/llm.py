@@ -12,7 +12,7 @@ from urllib.error import HTTPError, URLError
 from .data import ROOT, query_period
 from .history import encode, decode
 
-PROMPT_VERSION = "2026-12-11-v2"
+PROMPT_VERSION = "2026-12-11-v3"
 SUMMARY = json.loads((ROOT / "data/summary.json").read_text(encoding="utf-8"))
 
 DECLARATION = {
@@ -34,7 +34,8 @@ def chat(question, history, conversation_id="", state=None):
         raise RuntimeError('AI 모델 설정을 확인해 주세요.')
     instructions = (
         '너는 강남역 주변 가게 사장님을 위한 데이터 도우미다. 쉬운 한국어로 답한다. '
-        '2026년 1월 1일~10월 31일 2호선 강남역만 다룬다. 11월과 12월은 자료가 없다. 지하철 승하차는 매출이나 고유 방문자 수가 아니다. '
+        f'분석 기간은 {SUMMARY["period"]["start"]}부터 {SUMMARY["period"]["end"]}까지이며 2호선 강남역만 다룬다. 범위 밖에는 자료가 없다. 지하철 승하차는 매출이나 고유 방문자 수가 아니다. '
+        '이전 대화와 최신 요약의 범위나 수치가 다르면 최신 요약과 새 함수 결과를 사용한다. 강조용 별표나 Markdown 표 없이 읽기 쉬운 일반 문장으로 답한다. '
         '매출 증가 보장, 미래 예측, 인과관계 추정은 하지 않는다. 평일은 월~금이며 공휴일을 별도로 구분하지 않았다. '
         '요약에 없는 날짜별 수치는 query_period 함수를 호출하고 그 결과만 사용한다. 자료가 없으면 추정하지 말고 자료가 없다고 답한다. '
         '연도가 생략된 월·날짜는 2026년으로 해석하되 답변에 명시한다. 오늘·최근 같은 표현의 기준이 불분명하면 확인 질문을 한다. '

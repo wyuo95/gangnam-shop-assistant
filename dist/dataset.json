@@ -2,24 +2,24 @@
   "summary": {
     "period": {
       "start": "2026-01-01",
-      "end": "2026-10-31"
+      "end": "2026-11-30"
     },
-    "count": 304,
+    "count": 334,
     "metrics": {
-      "count": 304,
-      "total": 46429896,
-      "mean": 152729.92,
+      "count": 334,
+      "total": 51012708,
+      "mean": 152732.66,
       "weekday": {
-        "count": 217,
-        "total": 37706875,
-        "mean": 173764.4
+        "count": 238,
+        "total": 41379889,
+        "mean": 173865.08
       },
       "weekend": {
-        "count": 87,
-        "total": 8723021,
-        "mean": 100264.61
+        "count": 96,
+        "total": 9632819,
+        "mean": 100341.86
       },
-      "weekday_vs_weekend_pct": 73.31,
+      "weekday_vs_weekend_pct": 73.27,
       "highest_month": {
         "month": 4,
         "count": 30,
@@ -51,11 +51,11 @@
         "moving_average_7": 163463.43
       }
     },
-    "trend": "10월 하루 평균은 직전 달 대비 +0.59% 변화했습니다. 미래의 추세를 보장하지 않습니다.",
+    "trend": "11월 하루 평균은 직전 달 대비 +2.55% 변화했습니다. 미래의 추세를 보장하지 않습니다.",
     "observations": [
-      "평일 하루 평균 173,764.40건, 주말 100,264.61건으로 평일이 73.31% 많았습니다. 평일 대상 행사 계획의 참고 자료가 됩니다.",
+      "평일 하루 평균 173,865.08건, 주말 100,341.86건으로 평일이 73.27% 많았습니다. 평일 대상 행사 계획의 참고 자료가 됩니다.",
       "하루 평균이 가장 높은 달은 4월(161,372.03건), 가장 낮은 달은 2월(145,676.14건)이었습니다. 해당 연도의 월별 차이이며 매년 반복된다고 단정할 수 없습니다.",
-      "10월 하루 평균은 148,966.39건으로 직전 달 대비 +0.59% 변화했습니다. 행사를 계획할 때 가게 자체 방문·매출 추이도 별도로 확인해야 합니다."
+      "11월 하루 평균은 152,760.40건으로 직전 달 대비 +2.55% 변화했습니다. 행사를 계획할 때 가게 자체 방문·매출 추이도 별도로 확인해야 합니다."
     ]
   },
   "monthly": [
@@ -128,62 +128,69 @@
       "total": 4617958,
       "mean": 148966.39,
       "change_pct": 0.59
+    },
+    {
+      "month": 11,
+      "count": 30,
+      "total": 4582812,
+      "mean": 152760.4,
+      "change_pct": 2.55
     }
   ],
   "weekdays": [
     {
       "weekday": 0,
-      "count": 43,
-      "total": 7019660,
-      "mean": 163247.91
+      "count": 48,
+      "total": 7862318,
+      "mean": 163798.29
     },
     {
       "weekday": 1,
-      "count": 43,
-      "total": 7473259,
-      "mean": 173796.72
+      "count": 47,
+      "total": 8169085,
+      "mean": 173810.32
     },
     {
       "weekday": 2,
-      "count": 43,
-      "total": 7507996,
-      "mean": 174604.56
+      "count": 47,
+      "total": 8200347,
+      "mean": 174475.47
     },
     {
       "weekday": 3,
-      "count": 44,
-      "total": 7744788,
-      "mean": 176017.91
+      "count": 48,
+      "total": 8443229,
+      "mean": 175900.6
     },
     {
       "weekday": 4,
-      "count": 44,
-      "total": 7961172,
-      "mean": 180935.73
+      "count": 48,
+      "total": 8704910,
+      "mean": 181352.29
     },
     {
       "weekday": 5,
-      "count": 44,
-      "total": 5499421,
-      "mean": 124986.84
+      "count": 48,
+      "total": 6021632,
+      "mean": 125450.67
     },
     {
       "weekday": 6,
-      "count": 43,
-      "total": 3223600,
-      "mean": 74967.44
+      "count": 48,
+      "total": 3611187,
+      "mean": 75233.06
     }
   ],
   "groups": {
     "weekday": {
-      "count": 217,
-      "total": 37706875,
-      "mean": 173764.4
+      "count": 238,
+      "total": 41379889,
+      "mean": 173865.08
     },
     "weekend": {
-      "count": 87,
-      "total": 8723021,
-      "mean": 100264.61
+      "count": 96,
+      "total": 9632819,
+      "mean": 100341.86
     }
   },
   "daily": [
@@ -2618,6 +2625,246 @@
       "alighting": 63370,
       "total": 128100,
       "moving_average_7": 154781.29
+    },
+    {
+      "date": "2026-11-01",
+      "weekday": 6,
+      "boarding": 37908,
+      "alighting": 36854,
+      "total": 74762,
+      "moving_average_7": 154612.0
+    },
+    {
+      "date": "2026-11-02",
+      "weekday": 0,
+      "boarding": 86166,
+      "alighting": 84248,
+      "total": 170414,
+      "moving_average_7": 154704.43
+    },
+    {
+      "date": "2026-11-03",
+      "weekday": 1,
+      "boarding": 87334,
+      "alighting": 85840,
+      "total": 173174,
+      "moving_average_7": 154450.0
+    },
+    {
+      "date": "2026-11-04",
+      "weekday": 2,
+      "boarding": 87040,
+      "alighting": 85619,
+      "total": 172659,
+      "moving_average_7": 154088.86
+    },
+    {
+      "date": "2026-11-05",
+      "weekday": 3,
+      "boarding": 87494,
+      "alighting": 85373,
+      "total": 172867,
+      "moving_average_7": 153840.0
+    },
+    {
+      "date": "2026-11-06",
+      "weekday": 4,
+      "boarding": 92957,
+      "alighting": 92221,
+      "total": 185178,
+      "moving_average_7": 153879.14
+    },
+    {
+      "date": "2026-11-07",
+      "weekday": 5,
+      "boarding": 63296,
+      "alighting": 62358,
+      "total": 125654,
+      "moving_average_7": 153529.71
+    },
+    {
+      "date": "2026-11-08",
+      "weekday": 6,
+      "boarding": 37995,
+      "alighting": 35915,
+      "total": 73910,
+      "moving_average_7": 153408.0
+    },
+    {
+      "date": "2026-11-09",
+      "weekday": 0,
+      "boarding": 86306,
+      "alighting": 84620,
+      "total": 170926,
+      "moving_average_7": 153481.14
+    },
+    {
+      "date": "2026-11-10",
+      "weekday": 1,
+      "boarding": 88512,
+      "alighting": 86761,
+      "total": 175273,
+      "moving_average_7": 153781.0
+    },
+    {
+      "date": "2026-11-11",
+      "weekday": 2,
+      "boarding": 88283,
+      "alighting": 86756,
+      "total": 175039,
+      "moving_average_7": 154121.0
+    },
+    {
+      "date": "2026-11-12",
+      "weekday": 3,
+      "boarding": 88538,
+      "alighting": 87100,
+      "total": 175638,
+      "moving_average_7": 154516.86
+    },
+    {
+      "date": "2026-11-13",
+      "weekday": 4,
+      "boarding": 93693,
+      "alighting": 92896,
+      "total": 186589,
+      "moving_average_7": 154718.43
+    },
+    {
+      "date": "2026-11-14",
+      "weekday": 5,
+      "boarding": 66235,
+      "alighting": 65101,
+      "total": 131336,
+      "moving_average_7": 155530.14
+    },
+    {
+      "date": "2026-11-15",
+      "weekday": 6,
+      "boarding": 42813,
+      "alighting": 41413,
+      "total": 84226,
+      "moving_average_7": 157003.86
+    },
+    {
+      "date": "2026-11-16",
+      "weekday": 0,
+      "boarding": 84717,
+      "alighting": 83294,
+      "total": 168011,
+      "moving_average_7": 156587.43
+    },
+    {
+      "date": "2026-11-17",
+      "weekday": 1,
+      "boarding": 87191,
+      "alighting": 84907,
+      "total": 172098,
+      "moving_average_7": 156133.86
+    },
+    {
+      "date": "2026-11-18",
+      "weekday": 2,
+      "boarding": 86811,
+      "alighting": 84692,
+      "total": 171503,
+      "moving_average_7": 155628.71
+    },
+    {
+      "date": "2026-11-19",
+      "weekday": 3,
+      "boarding": 87763,
+      "alighting": 85806,
+      "total": 173569,
+      "moving_average_7": 155333.14
+    },
+    {
+      "date": "2026-11-20",
+      "weekday": 4,
+      "boarding": 93227,
+      "alighting": 92201,
+      "total": 185428,
+      "moving_average_7": 155167.29
+    },
+    {
+      "date": "2026-11-21",
+      "weekday": 5,
+      "boarding": 67340,
+      "alighting": 66052,
+      "total": 133392,
+      "moving_average_7": 155461.0
+    },
+    {
+      "date": "2026-11-22",
+      "weekday": 6,
+      "boarding": 39420,
+      "alighting": 38064,
+      "total": 77484,
+      "moving_average_7": 154497.86
+    },
+    {
+      "date": "2026-11-23",
+      "weekday": 0,
+      "boarding": 83823,
+      "alighting": 82288,
+      "total": 166111,
+      "moving_average_7": 154226.43
+    },
+    {
+      "date": "2026-11-24",
+      "weekday": 1,
+      "boarding": 88410,
+      "alighting": 86871,
+      "total": 175281,
+      "moving_average_7": 154681.14
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": 2,
+      "boarding": 87393,
+      "alighting": 85757,
+      "total": 173150,
+      "moving_average_7": 154916.43
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": 3,
+      "boarding": 89056,
+      "alighting": 87311,
+      "total": 176367,
+      "moving_average_7": 155316.14
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": 4,
+      "boarding": 93762,
+      "alighting": 92781,
+      "total": 186543,
+      "moving_average_7": 155475.43
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": 5,
+      "boarding": 66035,
+      "alighting": 65794,
+      "total": 131829,
+      "moving_average_7": 155252.14
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": 6,
+      "boarding": 39215,
+      "alighting": 37990,
+      "total": 77205,
+      "moving_average_7": 155212.29
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": 0,
+      "boarding": 84516,
+      "alighting": 82680,
+      "total": 167196,
+      "moving_average_7": 155367.29
     }
   ],
   "provenance": {
@@ -2665,16 +2912,20 @@
       {
         "file": "CARD_SUBWAY_MONTH_202610.csv",
         "sha256": "dca434c3b966c171697f35999ac9fbb54a258225ccb829f3c5082663fe89eb02"
+      },
+      {
+        "file": "CARD_SUBWAY_MONTH_202611.csv",
+        "sha256": "9280ebb9fb64ce25353f7520b6a044bae28b30d29ae1b73777db1085c0b63298"
       }
     ],
     "encoding": "UTF-8 BOM",
-    "raw_selected_rows": 304,
-    "checked_date": "2026-12-07",
-    "availability": "공식 월별 원본 파일 기준 2026년 1~10월. 실시간 또는 2026년 전체 자료가 아님. 11~12월은 미포함.",
+    "raw_selected_rows": 334,
+    "checked_date": "2026-12-11",
+    "availability": "공식 월별 원본 파일 기준 2026년 1~11월. 실시간 또는 2026년 전체 자료가 아님. 12월은 미포함.",
     "missing_days": 0,
     "duplicate_rows": 0,
     "invalid_values": 0,
-    "processing": "단일 데이터셋 OA-12914의 월별 원본 10개에서 2호선·강남 정확히 일치하는 행만 선택. 일별 승차총승객수+하차총승객수. 이상치 임의 삭제·결측값 보간 없음.",
+    "processing": "단일 데이터셋 OA-12914의 월별 원본 11개에서 2호선·강남 정확히 일치하는 행만 선택. 일별 승차총승객수+하차총승객수. 이상치 임의 삭제·결측값 보간 없음.",
     "weekday_definition": "월~금 / 토~일. 공휴일을 별도 분류하지 않음."
   }
 }

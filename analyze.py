@@ -76,7 +76,7 @@ def build():
     for p, value in [(old_path,summary),(ROOT/'data/provenance.json',provenance),(ROOT/'dist/dataset.json',data)]:
         p.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding='utf-8')
     with (ROOT/'data/gangnam_daily.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        writer = csv.DictWriter(f,fieldnames=daily[0].keys()); writer.writeheader(); writer.writerows(daily)
+        writer = csv.DictWriter(f,fieldnames=daily[0].keys(),lineterminator="\n"); writer.writeheader(); writer.writerows(daily)
     # A shareable, reproducible SVG chart; only computed values are plotted.
     bars = []
     scale = max(r['mean'] for r in monthly)
